@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nevesptmanager.example/schema/exercise-library-master-v1.json",
+  "title": "Neves PT Manager exercise library master",
+  "type": "object",
+  "required": ["schemaVersion", "catalogVersion", "sourceAudit", "exercises"],
+  "properties": {
+    "schemaVersion": { "const": 1 },
+    "catalogVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+    "generatedOn": { "type": "string", "format": "date" },
+    "sourceAudit": { "type": "object" },
+    "exercises": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "names", "region", "muscleGroup", "equipment", "videoUrl", "source"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "names": {
+            "type": "object", "additionalProperties": false, "required": ["pt", "en"],
+            "properties": { "pt": { "type": "string", "minLength": 1 }, "en": { "type": "string", "minLength": 1 } }
+          },
+          "region": { "enum": ["Membros Superiores", "Membros Inferiores", "Core", "Outros"] },
+          "muscleGroup": { "enum": ["Peito", "Costas", "Ombros", "Bíceps", "Tríceps", "Quadríceps", "Isquiotibiais", "Glúteos", "Gémeos", "Abdómen", "Lombar", "Outros"] },
+          "equipment": { "type": "string", "minLength": 1 },
+          "videoUrl": { "type": ["string", "null"], "format": "uri" },
+          "source": {
+            "type": "object", "additionalProperties": false,
+            "required": ["dataset", "exerciseId", "exerciseName"],
+            "properties": { "dataset": { "const": "Free Exercise DB" }, "exerciseId": { "type": "string" }, "exerciseName": { "type": "string" } }
+          }
+        }
+      }
+    }
+  }
+}

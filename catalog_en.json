@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "language": "en",
+  "source": "Neves PT Manager exercise library master",
+  "exercises": [
+    {
+      "id": "barbell-bench-press",
+      "name": "Barbell Bench Press",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": "Dumbbell Bench Press",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-barbell-bench-press",
+      "name": "Incline Barbell Bench Press",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": "Incline Dumbbell Press",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": "Dumbbell Fly",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-crossover",
+      "name": "Cable Crossover",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "machine-chest-press",
+      "name": "Machine Chest Press",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "push-up",
+      "name": "Push-Up",
+      "region": "Upper Body",
+      "muscleGroup": "Chest",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "assisted-pull-up",
+      "name": "Assisted Pull-Up",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "resistance band",
+      "videoUrl": null
+    },
+    {
+      "id": "pull-up",
+      "name": "Pull-Up",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Lat Pulldown",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "name": "Close-Grip Lat Pulldown",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-row",
+      "name": "Barbell Row",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "name": "One-Arm Dumbbell Row",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Seated Cable Row",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "inverted-row",
+      "name": "Inverted Row",
+      "region": "Upper Body",
+      "muscleGroup": "Back",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": "Dumbbell Shoulder Press",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-shoulder-press",
+      "name": "Barbell Shoulder Press",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "machine-shoulder-press",
+      "name": "Machine Shoulder Press",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "name": "Dumbbell Lateral Raise",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "name": "Dumbbell Front Raise",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "rear-delt-fly",
+      "name": "Rear Delt Fly",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "region": "Upper Body",
+      "muscleGroup": "Shoulders",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-curl",
+      "name": "Barbell Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": "EZ-Bar Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "name": "Dumbbell Biceps Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Hammer Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Incline Dumbbell Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-biceps-curl",
+      "name": "Cable Biceps Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Preacher Curl",
+      "region": "Upper Body",
+      "muscleGroup": "Biceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "close-grip-bench-press",
+      "name": "Close-Grip Bench Press",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "bench-dip",
+      "name": "Bench Dip",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "parallel-bar-dip",
+      "name": "Parallel Bar Dip",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": "Triceps Pushdown",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "rope-triceps-pushdown",
+      "name": "Rope Triceps Pushdown",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "overhead-rope-triceps-extension",
+      "name": "Overhead Rope Triceps Extension",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-triceps-extension",
+      "name": "Dumbbell Triceps Extension",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "ez-bar-skull-crusher",
+      "name": "EZ-Bar Skull Crusher",
+      "region": "Upper Body",
+      "muscleGroup": "Triceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Bodyweight Squat",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "back-squat",
+      "name": "Back Squat",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "front-squat",
+      "name": "Front Squat",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "goblet-squat",
+      "name": "Goblet Squat",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-press",
+      "name": "Leg Press",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-extension",
+      "name": "Leg Extension",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-lunge",
+      "name": "Dumbbell Lunge",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Bulgarian Split Squat",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-step-up",
+      "name": "Dumbbell Step-Up",
+      "region": "Lower Body",
+      "muscleGroup": "Quadriceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Romanian Deadlift",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "stiff-leg-dumbbell-deadlift",
+      "name": "Stiff-Leg Dumbbell Deadlift",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": "Lying Leg Curl",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Seated Leg Curl",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "slider-leg-curl",
+      "name": "Slider Leg Curl",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "glute-ham-raise",
+      "name": "Glute-Ham Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Hamstrings",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-hip-thrust",
+      "name": "Barbell Hip Thrust",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Glute Bridge",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Single-Leg Glute Bridge",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-glute-kickback",
+      "name": "Cable Glute Kickback",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-pull-through",
+      "name": "Cable Pull-Through",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "band-hip-extension",
+      "name": "Band Hip Extension",
+      "region": "Lower Body",
+      "muscleGroup": "Glutes",
+      "equipment": "resistance band",
+      "videoUrl": null
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Standing Calf Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Calves",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "standing-dumbbell-calf-raise",
+      "name": "Standing Dumbbell Calf Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Calves",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Seated Calf Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Calves",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "name": "Leg Press Calf Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Calves",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "smith-machine-calf-raise",
+      "name": "Smith Machine Calf Raise",
+      "region": "Lower Body",
+      "muscleGroup": "Calves",
+      "equipment": "smith machine",
+      "videoUrl": null
+    },
+    {
+      "id": "plank",
+      "name": "Plank",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "crunch",
+      "name": "Crunch",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "reverse-crunch",
+      "name": "Reverse Crunch",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Hanging Leg Raise",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": "Ab Wheel Rollout",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "ab wheel",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-crunch",
+      "name": "Cable Crunch",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "pallof-press",
+      "name": "Pallof Press",
+      "region": "Core",
+      "muscleGroup": "Abdominals",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "back-extension",
+      "name": "Back Extension",
+      "region": "Core",
+      "muscleGroup": "Lower Back",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "floor-back-extension",
+      "name": "Floor Back Extension",
+      "region": "Core",
+      "muscleGroup": "Lower Back",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "region": "Core",
+      "muscleGroup": "Lower Back",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "good-morning",
+      "name": "Barbell Good Morning",
+      "region": "Core",
+      "muscleGroup": "Lower Back",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-deadlift",
+      "name": "Barbell Deadlift",
+      "region": "Core",
+      "muscleGroup": "Lower Back",
+      "equipment": "barbell",
+      "videoUrl": null
+    }
+  ]
+}

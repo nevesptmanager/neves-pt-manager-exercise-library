@@ -1,0 +1,624 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "language": "pt",
+  "source": "Neves PT Manager exercise library master",
+  "exercises": [
+    {
+      "id": "barbell-bench-press",
+      "name": "Supino com Barra",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "name": "Supino com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-barbell-bench-press",
+      "name": "Supino Inclinado com Barra",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "name": "Supino Inclinado com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-fly",
+      "name": "Aberturas com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-crossover",
+      "name": "Crossover no Cabo",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "machine-chest-press",
+      "name": "Press de Peito na Máquina",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "push-up",
+      "name": "Flexões",
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "assisted-pull-up",
+      "name": "Elevações Assistidas",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "resistance band",
+      "videoUrl": null
+    },
+    {
+      "id": "pull-up",
+      "name": "Elevações",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "lat-pulldown",
+      "name": "Puxada na Polia Alta",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "name": "Puxada Fechada na Polia Alta",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-row",
+      "name": "Remada com Barra",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "name": "Remada Unilateral com Haltere",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-cable-row",
+      "name": "Remada Sentada no Cabo",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "inverted-row",
+      "name": "Remada Invertida",
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "name": "Press de Ombros com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-shoulder-press",
+      "name": "Press de Ombros com Barra",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "machine-shoulder-press",
+      "name": "Press de Ombros na Máquina",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "name": "Elevação Lateral com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "name": "Elevação Frontal com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "rear-delt-fly",
+      "name": "Aberturas Inversas",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "face-pull",
+      "name": "Face Pull",
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-curl",
+      "name": "Curl de Bíceps com Barra",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "ez-bar-curl",
+      "name": "Curl de Bíceps com Barra EZ",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "name": "Curl de Bíceps com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "hammer-curl",
+      "name": "Curl Martelo",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "name": "Curl Inclinado com Halteres",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-biceps-curl",
+      "name": "Curl de Bíceps no Cabo",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "preacher-curl",
+      "name": "Curl no Banco Scott",
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "close-grip-bench-press",
+      "name": "Supino com Pegada Fechada",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "bench-dip",
+      "name": "Fundos no Banco",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "parallel-bar-dip",
+      "name": "Fundos nas Paralelas",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "triceps-pushdown",
+      "name": "Extensão de Tríceps na Polia",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "rope-triceps-pushdown",
+      "name": "Extensão de Tríceps com Corda",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "overhead-rope-triceps-extension",
+      "name": "Extensão de Tríceps Acima da Cabeça com Corda",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-triceps-extension",
+      "name": "Extensão de Tríceps com Haltere",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "ez-bar-skull-crusher",
+      "name": "Extensão de Tríceps Deitado com Barra EZ",
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "ez bar",
+      "videoUrl": null
+    },
+    {
+      "id": "bodyweight-squat",
+      "name": "Agachamento com Peso Corporal",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "back-squat",
+      "name": "Agachamento com Barra",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "front-squat",
+      "name": "Agachamento Frontal",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "goblet-squat",
+      "name": "Agachamento Goblet",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-press",
+      "name": "Prensa de Pernas",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-extension",
+      "name": "Extensão de Pernas",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-lunge",
+      "name": "Afundos com Halteres",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "name": "Agachamento Búlgaro com Halteres",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "dumbbell-step-up",
+      "name": "Subida ao Banco com Halteres",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "romanian-deadlift",
+      "name": "Peso Morto Romeno",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "stiff-leg-dumbbell-deadlift",
+      "name": "Peso Morto de Pernas Estendidas com Halteres",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "lying-leg-curl",
+      "name": "Flexão de Pernas Deitado",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-leg-curl",
+      "name": "Flexão de Pernas Sentado",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "slider-leg-curl",
+      "name": "Flexão de Pernas Deslizante",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "glute-ham-raise",
+      "name": "Elevação Glúteo-Isquiotibial",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-hip-thrust",
+      "name": "Hip Thrust com Barra",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "glute-bridge",
+      "name": "Ponte de Glúteos",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "name": "Ponte de Glúteos Unilateral",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-glute-kickback",
+      "name": "Coice de Glúteo no Cabo",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-pull-through",
+      "name": "Pull-Through no Cabo",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "band-hip-extension",
+      "name": "Extensão da Anca com Banda",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "resistance band",
+      "videoUrl": null
+    },
+    {
+      "id": "standing-calf-raise",
+      "name": "Elevação de Gémeos em Pé",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "standing-dumbbell-calf-raise",
+      "name": "Elevação de Gémeos em Pé com Halteres",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "dumbbell",
+      "videoUrl": null
+    },
+    {
+      "id": "seated-calf-raise",
+      "name": "Elevação de Gémeos Sentado",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "name": "Elevação de Gémeos na Prensa",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "machine",
+      "videoUrl": null
+    },
+    {
+      "id": "smith-machine-calf-raise",
+      "name": "Elevação de Gémeos na Smith",
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "smith machine",
+      "videoUrl": null
+    },
+    {
+      "id": "plank",
+      "name": "Prancha",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "dead-bug",
+      "name": "Dead Bug",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "crunch",
+      "name": "Abdominal Crunch",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "reverse-crunch",
+      "name": "Crunch Inverso",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "hanging-leg-raise",
+      "name": "Elevação de Pernas Suspenso",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "name": "Roda Abdominal",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "ab wheel",
+      "videoUrl": null
+    },
+    {
+      "id": "cable-crunch",
+      "name": "Crunch no Cabo",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "pallof-press",
+      "name": "Press Pallof",
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "cable",
+      "videoUrl": null
+    },
+    {
+      "id": "back-extension",
+      "name": "Extensão Lombar",
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "floor-back-extension",
+      "name": "Extensão Lombar no Chão",
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "superman",
+      "name": "Superman",
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null
+    },
+    {
+      "id": "good-morning",
+      "name": "Good Morning com Barra",
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "barbell",
+      "videoUrl": null
+    },
+    {
+      "id": "barbell-deadlift",
+      "name": "Peso Morto com Barra",
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "barbell",
+      "videoUrl": null
+    }
+  ]
+}

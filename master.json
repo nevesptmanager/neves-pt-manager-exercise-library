@@ -1,0 +1,1248 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "1.0.0",
+  "generatedOn": "2026-08-24",
+  "sourceAudit": {
+    "repository": "https://github.com/yuhonas/free-exercise-db",
+    "datasetPath": "dist/exercises.json",
+    "license": "Unlicense",
+    "sourceRecordCount": 873,
+    "sourceSha256": "d68a817484964095e6af0be2cdcbcc2c2504168d1d190c7d5c725ce52f3ae1f4",
+    "mediaCopied": false,
+    "instructionsCopied": false
+  },
+  "exercises": [
+    {
+      "id": "barbell-bench-press",
+      "names": {
+        "pt": "Supino com Barra",
+        "en": "Barbell Bench Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+        "exerciseName": "Barbell Bench Press - Medium Grip"
+      }
+    },
+    {
+      "id": "dumbbell-bench-press",
+      "names": {
+        "pt": "Supino com Halteres",
+        "en": "Dumbbell Bench Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Bench_Press",
+        "exerciseName": "Dumbbell Bench Press"
+      }
+    },
+    {
+      "id": "incline-barbell-bench-press",
+      "names": {
+        "pt": "Supino Inclinado com Barra",
+        "en": "Incline Barbell Bench Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Incline_Bench_Press_-_Medium_Grip",
+        "exerciseName": "Barbell Incline Bench Press - Medium Grip"
+      }
+    },
+    {
+      "id": "incline-dumbbell-press",
+      "names": {
+        "pt": "Supino Inclinado com Halteres",
+        "en": "Incline Dumbbell Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Incline_Dumbbell_Press",
+        "exerciseName": "Incline Dumbbell Press"
+      }
+    },
+    {
+      "id": "dumbbell-fly",
+      "names": {
+        "pt": "Aberturas com Halteres",
+        "en": "Dumbbell Fly"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Flyes",
+        "exerciseName": "Dumbbell Flyes"
+      }
+    },
+    {
+      "id": "cable-crossover",
+      "names": {
+        "pt": "Crossover no Cabo",
+        "en": "Cable Crossover"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Cable_Crossover",
+        "exerciseName": "Cable Crossover"
+      }
+    },
+    {
+      "id": "machine-chest-press",
+      "names": {
+        "pt": "Press de Peito na Máquina",
+        "en": "Machine Chest Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Machine_Bench_Press",
+        "exerciseName": "Machine Bench Press"
+      }
+    },
+    {
+      "id": "push-up",
+      "names": {
+        "pt": "Flexões",
+        "en": "Push-Up"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Peito",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Pushups",
+        "exerciseName": "Pushups"
+      }
+    },
+    {
+      "id": "assisted-pull-up",
+      "names": {
+        "pt": "Elevações Assistidas",
+        "en": "Assisted Pull-Up"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "resistance band",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Band_Assisted_Pull-Up",
+        "exerciseName": "Band Assisted Pull-Up"
+      }
+    },
+    {
+      "id": "pull-up",
+      "names": {
+        "pt": "Elevações",
+        "en": "Pull-Up"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Pullups",
+        "exerciseName": "Pullups"
+      }
+    },
+    {
+      "id": "lat-pulldown",
+      "names": {
+        "pt": "Puxada na Polia Alta",
+        "en": "Lat Pulldown"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Wide-Grip_Lat_Pulldown",
+        "exerciseName": "Wide-Grip Lat Pulldown"
+      }
+    },
+    {
+      "id": "close-grip-lat-pulldown",
+      "names": {
+        "pt": "Puxada Fechada na Polia Alta",
+        "en": "Close-Grip Lat Pulldown"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Close-Grip_Front_Lat_Pulldown",
+        "exerciseName": "Close-Grip Front Lat Pulldown"
+      }
+    },
+    {
+      "id": "barbell-row",
+      "names": {
+        "pt": "Remada com Barra",
+        "en": "Barbell Row"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Bent_Over_Barbell_Row",
+        "exerciseName": "Bent Over Barbell Row"
+      }
+    },
+    {
+      "id": "one-arm-dumbbell-row",
+      "names": {
+        "pt": "Remada Unilateral com Haltere",
+        "en": "One-Arm Dumbbell Row"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "One-Arm_Dumbbell_Row",
+        "exerciseName": "One-Arm Dumbbell Row"
+      }
+    },
+    {
+      "id": "seated-cable-row",
+      "names": {
+        "pt": "Remada Sentada no Cabo",
+        "en": "Seated Cable Row"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Seated_Cable_Rows",
+        "exerciseName": "Seated Cable Rows"
+      }
+    },
+    {
+      "id": "inverted-row",
+      "names": {
+        "pt": "Remada Invertida",
+        "en": "Inverted Row"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Costas",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Inverted_Row",
+        "exerciseName": "Inverted Row"
+      }
+    },
+    {
+      "id": "dumbbell-shoulder-press",
+      "names": {
+        "pt": "Press de Ombros com Halteres",
+        "en": "Dumbbell Shoulder Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Shoulder_Press",
+        "exerciseName": "Dumbbell Shoulder Press"
+      }
+    },
+    {
+      "id": "barbell-shoulder-press",
+      "names": {
+        "pt": "Press de Ombros com Barra",
+        "en": "Barbell Shoulder Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Shoulder_Press",
+        "exerciseName": "Barbell Shoulder Press"
+      }
+    },
+    {
+      "id": "machine-shoulder-press",
+      "names": {
+        "pt": "Press de Ombros na Máquina",
+        "en": "Machine Shoulder Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Machine_Shoulder_Military_Press",
+        "exerciseName": "Machine Shoulder (Military) Press"
+      }
+    },
+    {
+      "id": "dumbbell-lateral-raise",
+      "names": {
+        "pt": "Elevação Lateral com Halteres",
+        "en": "Dumbbell Lateral Raise"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Side_Lateral_Raise",
+        "exerciseName": "Side Lateral Raise"
+      }
+    },
+    {
+      "id": "dumbbell-front-raise",
+      "names": {
+        "pt": "Elevação Frontal com Halteres",
+        "en": "Dumbbell Front Raise"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Front_Dumbbell_Raise",
+        "exerciseName": "Front Dumbbell Raise"
+      }
+    },
+    {
+      "id": "rear-delt-fly",
+      "names": {
+        "pt": "Aberturas Inversas",
+        "en": "Rear Delt Fly"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Reverse_Flyes",
+        "exerciseName": "Reverse Flyes"
+      }
+    },
+    {
+      "id": "face-pull",
+      "names": {
+        "pt": "Face Pull",
+        "en": "Face Pull"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Ombros",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Face_Pull",
+        "exerciseName": "Face Pull"
+      }
+    },
+    {
+      "id": "barbell-curl",
+      "names": {
+        "pt": "Curl de Bíceps com Barra",
+        "en": "Barbell Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Curl",
+        "exerciseName": "Barbell Curl"
+      }
+    },
+    {
+      "id": "ez-bar-curl",
+      "names": {
+        "pt": "Curl de Bíceps com Barra EZ",
+        "en": "EZ-Bar Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "ez bar",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "EZ-Bar_Curl",
+        "exerciseName": "EZ-Bar Curl"
+      }
+    },
+    {
+      "id": "dumbbell-biceps-curl",
+      "names": {
+        "pt": "Curl de Bíceps com Halteres",
+        "en": "Dumbbell Biceps Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Bicep_Curl",
+        "exerciseName": "Dumbbell Bicep Curl"
+      }
+    },
+    {
+      "id": "hammer-curl",
+      "names": {
+        "pt": "Curl Martelo",
+        "en": "Hammer Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Hammer_Curls",
+        "exerciseName": "Hammer Curls"
+      }
+    },
+    {
+      "id": "incline-dumbbell-curl",
+      "names": {
+        "pt": "Curl Inclinado com Halteres",
+        "en": "Incline Dumbbell Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Incline_Dumbbell_Curl",
+        "exerciseName": "Incline Dumbbell Curl"
+      }
+    },
+    {
+      "id": "cable-biceps-curl",
+      "names": {
+        "pt": "Curl de Bíceps no Cabo",
+        "en": "Cable Biceps Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Standing_Biceps_Cable_Curl",
+        "exerciseName": "Standing Biceps Cable Curl"
+      }
+    },
+    {
+      "id": "preacher-curl",
+      "names": {
+        "pt": "Curl no Banco Scott",
+        "en": "Preacher Curl"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Bíceps",
+      "equipment": "ez bar",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Preacher_Curl",
+        "exerciseName": "Preacher Curl"
+      }
+    },
+    {
+      "id": "close-grip-bench-press",
+      "names": {
+        "pt": "Supino com Pegada Fechada",
+        "en": "Close-Grip Bench Press"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Close-Grip_Barbell_Bench_Press",
+        "exerciseName": "Close-Grip Barbell Bench Press"
+      }
+    },
+    {
+      "id": "bench-dip",
+      "names": {
+        "pt": "Fundos no Banco",
+        "en": "Bench Dip"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Bench_Dips",
+        "exerciseName": "Bench Dips"
+      }
+    },
+    {
+      "id": "parallel-bar-dip",
+      "names": {
+        "pt": "Fundos nas Paralelas",
+        "en": "Parallel Bar Dip"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dips_-_Triceps_Version",
+        "exerciseName": "Dips - Triceps Version"
+      }
+    },
+    {
+      "id": "triceps-pushdown",
+      "names": {
+        "pt": "Extensão de Tríceps na Polia",
+        "en": "Triceps Pushdown"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Triceps_Pushdown",
+        "exerciseName": "Triceps Pushdown"
+      }
+    },
+    {
+      "id": "rope-triceps-pushdown",
+      "names": {
+        "pt": "Extensão de Tríceps com Corda",
+        "en": "Rope Triceps Pushdown"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Triceps_Pushdown_-_Rope_Attachment",
+        "exerciseName": "Triceps Pushdown - Rope Attachment"
+      }
+    },
+    {
+      "id": "overhead-rope-triceps-extension",
+      "names": {
+        "pt": "Extensão de Tríceps Acima da Cabeça com Corda",
+        "en": "Overhead Rope Triceps Extension"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Triceps_Overhead_Extension_with_Rope",
+        "exerciseName": "Triceps Overhead Extension with Rope"
+      }
+    },
+    {
+      "id": "dumbbell-triceps-extension",
+      "names": {
+        "pt": "Extensão de Tríceps com Haltere",
+        "en": "Dumbbell Triceps Extension"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Standing_Dumbbell_Triceps_Extension",
+        "exerciseName": "Standing Dumbbell Triceps Extension"
+      }
+    },
+    {
+      "id": "ez-bar-skull-crusher",
+      "names": {
+        "pt": "Extensão de Tríceps Deitado com Barra EZ",
+        "en": "EZ-Bar Skull Crusher"
+      },
+      "region": "Membros Superiores",
+      "muscleGroup": "Tríceps",
+      "equipment": "ez bar",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "EZ-Bar_Skullcrusher",
+        "exerciseName": "EZ-Bar Skullcrusher"
+      }
+    },
+    {
+      "id": "bodyweight-squat",
+      "names": {
+        "pt": "Agachamento com Peso Corporal",
+        "en": "Bodyweight Squat"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Bodyweight_Squat",
+        "exerciseName": "Bodyweight Squat"
+      }
+    },
+    {
+      "id": "back-squat",
+      "names": {
+        "pt": "Agachamento com Barra",
+        "en": "Back Squat"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Full_Squat",
+        "exerciseName": "Barbell Full Squat"
+      }
+    },
+    {
+      "id": "front-squat",
+      "names": {
+        "pt": "Agachamento Frontal",
+        "en": "Front Squat"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Front_Barbell_Squat",
+        "exerciseName": "Front Barbell Squat"
+      }
+    },
+    {
+      "id": "goblet-squat",
+      "names": {
+        "pt": "Agachamento Goblet",
+        "en": "Goblet Squat"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Goblet_Squat",
+        "exerciseName": "Goblet Squat"
+      }
+    },
+    {
+      "id": "leg-press",
+      "names": {
+        "pt": "Prensa de Pernas",
+        "en": "Leg Press"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Leg_Press",
+        "exerciseName": "Leg Press"
+      }
+    },
+    {
+      "id": "leg-extension",
+      "names": {
+        "pt": "Extensão de Pernas",
+        "en": "Leg Extension"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Leg_Extensions",
+        "exerciseName": "Leg Extensions"
+      }
+    },
+    {
+      "id": "dumbbell-lunge",
+      "names": {
+        "pt": "Afundos com Halteres",
+        "en": "Dumbbell Lunge"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Lunges",
+        "exerciseName": "Dumbbell Lunges"
+      }
+    },
+    {
+      "id": "bulgarian-split-squat",
+      "names": {
+        "pt": "Agachamento Búlgaro com Halteres",
+        "en": "Bulgarian Split Squat"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Split_Squat_with_Dumbbells",
+        "exerciseName": "Split Squat with Dumbbells"
+      }
+    },
+    {
+      "id": "dumbbell-step-up",
+      "names": {
+        "pt": "Subida ao Banco com Halteres",
+        "en": "Dumbbell Step-Up"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Quadríceps",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dumbbell_Step_Ups",
+        "exerciseName": "Dumbbell Step Ups"
+      }
+    },
+    {
+      "id": "romanian-deadlift",
+      "names": {
+        "pt": "Peso Morto Romeno",
+        "en": "Romanian Deadlift"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Romanian_Deadlift",
+        "exerciseName": "Romanian Deadlift"
+      }
+    },
+    {
+      "id": "stiff-leg-dumbbell-deadlift",
+      "names": {
+        "pt": "Peso Morto de Pernas Estendidas com Halteres",
+        "en": "Stiff-Leg Dumbbell Deadlift"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Stiff-Legged_Dumbbell_Deadlift",
+        "exerciseName": "Stiff-Legged Dumbbell Deadlift"
+      }
+    },
+    {
+      "id": "lying-leg-curl",
+      "names": {
+        "pt": "Flexão de Pernas Deitado",
+        "en": "Lying Leg Curl"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Lying_Leg_Curls",
+        "exerciseName": "Lying Leg Curls"
+      }
+    },
+    {
+      "id": "seated-leg-curl",
+      "names": {
+        "pt": "Flexão de Pernas Sentado",
+        "en": "Seated Leg Curl"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Seated_Leg_Curl",
+        "exerciseName": "Seated Leg Curl"
+      }
+    },
+    {
+      "id": "slider-leg-curl",
+      "names": {
+        "pt": "Flexão de Pernas Deslizante",
+        "en": "Slider Leg Curl"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Platform_Hamstring_Slides",
+        "exerciseName": "Platform Hamstring Slides"
+      }
+    },
+    {
+      "id": "glute-ham-raise",
+      "names": {
+        "pt": "Elevação Glúteo-Isquiotibial",
+        "en": "Glute-Ham Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Isquiotibiais",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Natural_Glute_Ham_Raise",
+        "exerciseName": "Natural Glute Ham Raise"
+      }
+    },
+    {
+      "id": "barbell-hip-thrust",
+      "names": {
+        "pt": "Hip Thrust com Barra",
+        "en": "Barbell Hip Thrust"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Hip_Thrust",
+        "exerciseName": "Barbell Hip Thrust"
+      }
+    },
+    {
+      "id": "glute-bridge",
+      "names": {
+        "pt": "Ponte de Glúteos",
+        "en": "Glute Bridge"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Butt_Lift_Bridge",
+        "exerciseName": "Butt Lift (Bridge)"
+      }
+    },
+    {
+      "id": "single-leg-glute-bridge",
+      "names": {
+        "pt": "Ponte de Glúteos Unilateral",
+        "en": "Single-Leg Glute Bridge"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Single_Leg_Glute_Bridge",
+        "exerciseName": "Single Leg Glute Bridge"
+      }
+    },
+    {
+      "id": "cable-glute-kickback",
+      "names": {
+        "pt": "Coice de Glúteo no Cabo",
+        "en": "Cable Glute Kickback"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "One-Legged_Cable_Kickback",
+        "exerciseName": "One-Legged Cable Kickback"
+      }
+    },
+    {
+      "id": "cable-pull-through",
+      "names": {
+        "pt": "Pull-Through no Cabo",
+        "en": "Cable Pull-Through"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Pull_Through",
+        "exerciseName": "Pull Through"
+      }
+    },
+    {
+      "id": "band-hip-extension",
+      "names": {
+        "pt": "Extensão da Anca com Banda",
+        "en": "Band Hip Extension"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Glúteos",
+      "equipment": "resistance band",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Hip_Extension_with_Bands",
+        "exerciseName": "Hip Extension with Bands"
+      }
+    },
+    {
+      "id": "standing-calf-raise",
+      "names": {
+        "pt": "Elevação de Gémeos em Pé",
+        "en": "Standing Calf Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Standing_Calf_Raises",
+        "exerciseName": "Standing Calf Raises"
+      }
+    },
+    {
+      "id": "standing-dumbbell-calf-raise",
+      "names": {
+        "pt": "Elevação de Gémeos em Pé com Halteres",
+        "en": "Standing Dumbbell Calf Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "dumbbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Standing_Dumbbell_Calf_Raise",
+        "exerciseName": "Standing Dumbbell Calf Raise"
+      }
+    },
+    {
+      "id": "seated-calf-raise",
+      "names": {
+        "pt": "Elevação de Gémeos Sentado",
+        "en": "Seated Calf Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Seated_Calf_Raise",
+        "exerciseName": "Seated Calf Raise"
+      }
+    },
+    {
+      "id": "leg-press-calf-raise",
+      "names": {
+        "pt": "Elevação de Gémeos na Prensa",
+        "en": "Leg Press Calf Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Calf_Press_On_The_Leg_Press_Machine",
+        "exerciseName": "Calf Press On The Leg Press Machine"
+      }
+    },
+    {
+      "id": "smith-machine-calf-raise",
+      "names": {
+        "pt": "Elevação de Gémeos na Smith",
+        "en": "Smith Machine Calf Raise"
+      },
+      "region": "Membros Inferiores",
+      "muscleGroup": "Gémeos",
+      "equipment": "smith machine",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Smith_Machine_Calf_Raise",
+        "exerciseName": "Smith Machine Calf Raise"
+      }
+    },
+    {
+      "id": "plank",
+      "names": {
+        "pt": "Prancha",
+        "en": "Plank"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Plank",
+        "exerciseName": "Plank"
+      }
+    },
+    {
+      "id": "dead-bug",
+      "names": {
+        "pt": "Dead Bug",
+        "en": "Dead Bug"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Dead_Bug",
+        "exerciseName": "Dead Bug"
+      }
+    },
+    {
+      "id": "crunch",
+      "names": {
+        "pt": "Abdominal Crunch",
+        "en": "Crunch"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Crunches",
+        "exerciseName": "Crunches"
+      }
+    },
+    {
+      "id": "reverse-crunch",
+      "names": {
+        "pt": "Crunch Inverso",
+        "en": "Reverse Crunch"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Reverse_Crunch",
+        "exerciseName": "Reverse Crunch"
+      }
+    },
+    {
+      "id": "hanging-leg-raise",
+      "names": {
+        "pt": "Elevação de Pernas Suspenso",
+        "en": "Hanging Leg Raise"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Hanging_Leg_Raise",
+        "exerciseName": "Hanging Leg Raise"
+      }
+    },
+    {
+      "id": "ab-wheel-rollout",
+      "names": {
+        "pt": "Roda Abdominal",
+        "en": "Ab Wheel Rollout"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "ab wheel",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Ab_Roller",
+        "exerciseName": "Ab Roller"
+      }
+    },
+    {
+      "id": "cable-crunch",
+      "names": {
+        "pt": "Crunch no Cabo",
+        "en": "Cable Crunch"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Cable_Crunch",
+        "exerciseName": "Cable Crunch"
+      }
+    },
+    {
+      "id": "pallof-press",
+      "names": {
+        "pt": "Press Pallof",
+        "en": "Pallof Press"
+      },
+      "region": "Core",
+      "muscleGroup": "Abdómen",
+      "equipment": "cable",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Pallof_Press",
+        "exerciseName": "Pallof Press"
+      }
+    },
+    {
+      "id": "back-extension",
+      "names": {
+        "pt": "Extensão Lombar",
+        "en": "Back Extension"
+      },
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Hyperextensions_Back_Extensions",
+        "exerciseName": "Hyperextensions (Back Extensions)"
+      }
+    },
+    {
+      "id": "floor-back-extension",
+      "names": {
+        "pt": "Extensão Lombar no Chão",
+        "en": "Floor Back Extension"
+      },
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Hyperextensions_With_No_Hyperextension_Bench",
+        "exerciseName": "Hyperextensions With No Hyperextension Bench"
+      }
+    },
+    {
+      "id": "superman",
+      "names": {
+        "pt": "Superman",
+        "en": "Superman"
+      },
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "bodyweight",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Superman",
+        "exerciseName": "Superman"
+      }
+    },
+    {
+      "id": "good-morning",
+      "names": {
+        "pt": "Good Morning com Barra",
+        "en": "Barbell Good Morning"
+      },
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Stiff_Leg_Barbell_Good_Morning",
+        "exerciseName": "Stiff Leg Barbell Good Morning"
+      }
+    },
+    {
+      "id": "barbell-deadlift",
+      "names": {
+        "pt": "Peso Morto com Barra",
+        "en": "Barbell Deadlift"
+      },
+      "region": "Core",
+      "muscleGroup": "Lombar",
+      "equipment": "barbell",
+      "videoUrl": null,
+      "source": {
+        "dataset": "Free Exercise DB",
+        "exerciseId": "Barbell_Deadlift",
+        "exerciseName": "Barbell Deadlift"
+      }
+    }
+  ]
+}
