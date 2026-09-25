@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://nevesptmanager.example/schema/exercise-library-v2.json",
+  "title": "Neves PT Manager canonical exercise library schema v2",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "id",
+      "name",
+      "name_en",
+      "regionId",
+      "regionName",
+      "muscleGroupId",
+      "muscleGroupName",
+      "instructions",
+      "videoUrl"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^exe_[a-z0-9_]+$"
+      },
+      "name": {
+        "type": "string",
+        "minLength": 1
+      },
+      "name_en": {
+        "type": "string",
+        "minLength": 1
+      },
+      "regionId": {
+        "enum": [
+          "upper",
+          "lower",
+          "core"
+        ]
+      },
+      "regionName": {
+        "type": "string",
+        "minLength": 1
+      },
+      "muscleGroupId": {
+        "enum": [
+          "chest",
+          "back",
+          "shoulders",
+          "biceps",
+          "triceps",
+          "quadriceps",
+          "hamstrings",
+          "glutes",
+          "calves",
+          "abs"
+        ]
+      },
+      "muscleGroupName": {
+        "type": "string",
+        "minLength": 1
+      },
+      "instructions": {
+        "type": "string",
+        "minLength": 10
+      },
+      "videoUrl": {
+        "type": "string",
+        "pattern": "^https://www\\.youtube\\.com/watch\\?v=[a-zA-Z0-9_-]+$"
+      }
+    }
+  }
+}

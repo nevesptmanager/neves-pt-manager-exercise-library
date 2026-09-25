@@ -1,34 +1,49 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://nevesptmanager.example/schema/exercise-library-master-v1.json",
-  "title": "Neves PT Manager exercise library master",
+  "$id": "https://nevesptmanager.example/schema/exercise-library-master-v2.json",
+  "title": "Neves PT Manager canonical exercise library master v2",
   "type": "object",
-  "required": ["schemaVersion", "catalogVersion", "sourceAudit", "exercises"],
+  "required": ["schemaVersion", "catalogVersion", "generatedOn", "sourceAudit", "exercises"],
   "properties": {
-    "schemaVersion": { "const": 1 },
+    "schemaVersion": { "const": 2 },
     "catalogVersion": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
     "generatedOn": { "type": "string", "format": "date" },
     "sourceAudit": { "type": "object" },
+    "legacyIdMapping": { "type": "object" },
     "exercises": {
       "type": "array",
       "items": {
         "type": "object",
         "additionalProperties": false,
-        "required": ["id", "names", "region", "muscleGroup", "equipment", "videoUrl", "source"],
+        "required": ["id", "names", "regionId", "region", "muscleGroupId", "muscleGroup", "instructions", "videoUrl", "legacyIds"],
         "properties": {
-          "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "id": { "type": "string", "pattern": "^exe_[a-z0-9_]+$" },
           "names": {
-            "type": "object", "additionalProperties": false, "required": ["pt", "en"],
-            "properties": { "pt": { "type": "string", "minLength": 1 }, "en": { "type": "string", "minLength": 1 } }
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["pt", "en"],
+            "properties": {
+              "pt": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
           },
-          "region": { "enum": ["Membros Superiores", "Membros Inferiores", "Core", "Outros"] },
-          "muscleGroup": { "enum": ["Peito", "Costas", "Ombros", "Bíceps", "Tríceps", "Quadríceps", "Isquiotibiais", "Glúteos", "Gémeos", "Abdómen", "Lombar", "Outros"] },
-          "equipment": { "type": "string", "minLength": 1 },
-          "videoUrl": { "type": ["string", "null"], "format": "uri" },
-          "source": {
-            "type": "object", "additionalProperties": false,
-            "required": ["dataset", "exerciseId", "exerciseName"],
-            "properties": { "dataset": { "const": "Free Exercise DB" }, "exerciseId": { "type": "string" }, "exerciseName": { "type": "string" } }
+          "regionId": { "enum": ["upper", "lower", "core"] },
+          "region": { "enum": ["Membros Superiores", "Membros Inferiores", "Tronco / Core"] },
+          "muscleGroupId": { "enum": ["chest", "back", "shoulders", "biceps", "triceps", "quadriceps", "hamstrings", "glutes", "calves", "abs"] },
+          "muscleGroup": { "enum": ["Peito", "Costas", "Ombros", "Bíceps", "Tríceps", "Quadríceps", "Isquiotibiais", "Glúteos", "Gémeos", "Abdómen"] },
+          "instructions": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["pt", "en"],
+            "properties": {
+              "pt": { "type": "string", "minLength": 10 },
+              "en": { "type": "string", "minLength": 10 }
+            }
+          },
+          "videoUrl": { "type": "string", "pattern": "^https://www\\.youtube\\.com/watch\\?v=[a-zA-Z0-9_-]+$" },
+          "legacyIds": {
+            "type": "array",
+            "items": { "type": "string" }
           }
         }
       }

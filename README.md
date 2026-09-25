@@ -1,86 +1,86 @@
-# Neves PT Manager — Biblioteca externa de exercícios
+# Neves PT Manager — Biblioteca Canónica de Exercícios (v2.0.0)
 
-Primeira curadoria bilingue (PT/EN) para futura importação no Neves PT Manager. O pacote contém 77 exercícios de força comuns em treino presencial, organizados segundo a hierarquia atual do app:
+Catálogo canónico e desacoplado de exercícios para o ecossistema Neves PT Manager (Android App e Web Neves Client).
+Esta biblioteca foca-se nos **movimentos fundamentais e anatómicos**, removendo especificações rígidas de equipamento dos títulos (o equipamento é selecionado dinamicamente durante a prescrição pelo PT) e inclui descrições técnicas de execução e vídeos demonstrativos públicos no YouTube.
 
-- `Membros Superiores` → Peito, Costas, Ombros, Bíceps, Tríceps
-- `Membros Inferiores` → Quadríceps, Isquiotibiais, Glúteos, Gémeos
-- `Core` → Abdómen, Lombar
-- `Outros` → fallback reservado
+## Taxonomia e Cobertura (44 Exercícios Canónicos)
 
-## Conteúdo
+- **Membros Superiores (`upper` / Membros Superiores)**
+  - **Peito (`chest` / Peito)** (6 exercícios): Supino Plano, Supino Inclinado, Supino Declinado, Aberturas / Crucifixo, Flexões de Braços, Fundos para Peitoral.
+  - **Costas (`back` / Costas)** (7 exercícios): Puxada Alta, Remada Curvada, Remada Unilateral, Elevações Pronadas, Elevações Supinadas, Pullover, Remada Sentada.
+  - **Ombros (`shoulders` / Ombros)** (5 exercícios): Press Militar / Desenvolvimento, Elevações Laterais, Elevações Frontais, Crucifixo Invertido / Pássaro, Face Pull.
+  - **Bíceps (`biceps` / Bíceps)** (4 exercícios): Curl de Bíceps, Curl Martelo, Curl Concentrado, Curl no Banco Inclinado.
+  - **Tríceps (`triceps` / Tríceps)** (4 exercícios): Extensão de Tríceps à Testa, Extensão de Tríceps na Polia / Pushdown, Extensão de Tríceps Francês, Fundos entre Bancos.
 
-- `master.json`: fonte normalizada e independente do idioma de apresentação.
-- `catalog_pt.json`: catálogo de importação em português.
-- `catalog_en.json`: catálogo de importação em inglês.
-- `scripts/generate_catalogs.py`: regenera os catálogos a partir do master.
-- `scripts/build_master.py`: reproduz a curadoria a partir do JSON original e confirma os registos de origem.
-- `schema/master.schema.json`: contrato do master.
-- `LICENSE` e `NOTICE.md`: licença, origem e limites da reutilização.
+- **Membros Inferiores (`lower` / Membros Inferiores)**
+  - **Quadríceps (`quadriceps` / Quadríceps)** (5 exercícios): Agachamento, Afundos / Lunge, Agachamento Búlgaro, Prensa de Pernas / Leg Press, Extensão de Pernas.
+  - **Isquiotibiais (`hamstrings` / Isquiotibiais)** (2 exercícios): Levantamento Terra Romeno (RDL), Flexão de Pernas / Mesa Flexora.
+  - **Glúteos (`glutes` / Glúteos)** (3 exercícios): Elevação Pélvica / Hip Thrust, Ponte de Glúteos, Abdução da Anca.
+  - **Gémeos (`calves` / Gémeos)** (2 exercícios): Elevação de Gémeos em Pé, Elevação de Gémeos Sentado.
 
-Não são incluídos imagens, vídeos, caminhos de imagens ou instruções do dataset original. Todos os `videoUrl` estão a `null` para curadoria manual posterior.
+- **Tronco / Core (`core` / Tronco / Core)**
+  - **Abdómen e Estabilidade (`abs` / Abdómen)** (6 exercícios): Prancha Isométrica, Prancha Lateral, Crunch Abdominal, Elevação de Pernas, Roda Abdominal, Russian Twist.
 
-## Schema resumido
+---
 
-Cada elemento de `master.json` tem:
+## Ficheiros do Catálogo
+
+- `exercises_pt.json`: Ficheiro canónico de importação em Português segundo o Schema 1.B (array puro com validação rigorosa de 9 campos).
+- `exercises_en.json`: Ficheiro canónico de importação em Inglês segundo o Schema 1.B.
+- `index.json`: Manifesto raiz contendo metadados do catálogo, taxonomia agrupada, contagens por grupo muscular e lista completa de exercícios.
+- `catalog_pt.json`: Catálogo de compatibilidade retroativa com a app Android Neves PT Manager (mantém campos `region`, `muscleGroup`, `equipment` e adiciona `instructions` e `videoUrl`).
+- `catalog_en.json`: Catálogo de compatibilidade retroativa em inglês.
+- `master.json`: Fonte única da verdade normalizada com histórico de mapeamento de IDs legados (`legacyIdMapping`).
+- `schema/exercises.schema.json`: JSON Schema draft 2020-12 validando estritamente os registos de exercícios.
+- `schema/master.schema.json`: JSON Schema draft 2020-12 para o ficheiro `master.json`.
+- `scripts/build_library.js`: Script Node.js de compilação, normalização e auditoria da biblioteca.
+- `scripts/generate_catalogs.py`: Script Python 3 de exportação e sincronização a partir de `master.json`.
+
+---
+
+## Schema Canónico de Cada Registo
+
+Cada entrada no ficheiro `exercises_pt.json` e `exercises_en.json` contém rigorosamente:
 
 ```json
 {
-  "id": "barbell-bench-press",
-  "names": { "pt": "Supino com Barra", "en": "Barbell Bench Press" },
-  "region": "Membros Superiores",
-  "muscleGroup": "Peito",
-  "equipment": "barbell",
-  "videoUrl": null,
-  "source": {
-    "dataset": "Free Exercise DB",
-    "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
-    "exerciseName": "Barbell Bench Press - Medium Grip"
-  }
+  "id": "exe_chest_flat_bench_press",
+  "name": "Supino Plano",
+  "name_en": "Flat Bench Press",
+  "regionId": "upper",
+  "regionName": "Membros Superiores",
+  "muscleGroupId": "chest",
+  "muscleGroupName": "Peito",
+  "instructions": "Deitar no banco plano com os pés bem assentes no chão e as omoplatas retraídas. Baixar a carga de forma controlada até à linha média do peito, mantendo os cotovelos a cerca de 45-75 graus do tronco, e empurrar verticalmente até à extensão quase completa dos braços.",
+  "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg"
 }
 ```
 
-`id` é a chave técnica estável: não deve ser traduzida nem derivada novamente do nome visível. Os catálogos localizados mantêm o mesmo `id`.
+---
 
-## Gerar os catálogos
+## Compatibilidade Retroativa
 
-Requer Python 3.9 ou superior e não usa dependências externas:
+1. **Android Neves PT Manager (`GymTracker`)**: Consome `catalog_pt.json` ou `catalog_en.json`. Estes ficheiros mantêm intactos os campos esperados pelo DTO Kotlin (`CatalogExercise`: `id`, `name`, `region`, `muscleGroup`, `equipment`, `videoUrl`), garantindo que a importação local em SQLite/Room ocorra sem qualquer erro de serialização ou regressão.
+2. **Neves Client (Web)**: Reconhece os campos de vídeo (`videoUrl`) e instruções (`instructions`) para exibição direta ao aluno nos planos de treino partilhados via Google Drive/Sheets.
+3. **Mapeamento de IDs Legados**: Os identificadores da v1 (ex.: `barbell-bench-press`, `dumbbell-bench-press`) foram unificados no movimento canónico (`exe_chest_flat_bench_press`), estando o de-para documentado em `master.json` (`legacyIdMapping`).
 
-```text
-python scripts/generate_catalogs.py master.json .
+---
+
+## Geração e Validação
+
+Para regenerar todos os ficheiros via Node.js:
+
+```bash
+node scripts/build_library.js
 ```
 
-Para reproduzir/auditar o master a partir de uma cópia do dataset original:
+Para validar a integridade de sintaxe JSON:
 
-```text
-python scripts/build_master.py caminho/para/exercises.json master.json
-python scripts/generate_catalogs.py master.json .
+```bash
+node -e "JSON.parse(fs.readFileSync('exercises_pt.json'))"
+node -e "JSON.parse(fs.readFileSync('exercises_en.json'))"
+node -e "JSON.parse(fs.readFileSync('index.json'))"
+node -e "JSON.parse(fs.readFileSync('catalog_pt.json'))"
+node -e "JSON.parse(fs.readFileSync('catalog_en.json'))"
+node -e "JSON.parse(fs.readFileSync('master.json'))"
 ```
-
-O `sourceSha256` no master identifica exatamente a cópia de `dist/exercises.json` auditada nesta versão.
-
-## Contrato sugerido para “Importar biblioteca”
-
-O botão futuro deverá:
-
-1. escolher `catalog_pt.json` ou `catalog_en.json` segundo o idioma escolhido pelo utilizador;
-2. validar `schemaVersion` antes de ler os exercícios;
-3. usar `id` como chave de idempotência, evitando duplicar o mesmo exercício em importações repetidas;
-4. criar/procurar primeiro a região, depois o grupo muscular e por fim o exercício;
-5. aplicar `Outros` se uma região ou grupo futuro não for reconhecido;
-6. preservar exercícios personalizados e nunca os apagar durante a importação;
-7. apresentar um resumo antes de gravar: novos, já existentes, conflitos e ignorados;
-8. tratar `videoUrl: null` como ausência de vídeo, não como erro.
-
-Os nomes de região e grupo do catálogo PT coincidem com os defaults indicados para o app. No catálogo EN, esses rótulos são localizados, mas os IDs dos exercícios permanecem iguais.
-
-## Política de curadoria v1
-
-Foram preferidos exercícios reconhecíveis, ensináveis e frequentes em ginásios, cobrindo equipamento comum. Foram excluídas variantes quase duplicadas, movimentos competitivos/olímpicos, opções demasiado especializadas e media. Um exercício pode envolver vários músculos, mas ocupa um único grupo principal para respeitar a hierarquia atual.
-
-## Atualizações
-
-- Acrescentar ou corrigir nomes no `CURATED` de `scripts/build_master.py`.
-- Manter IDs existentes, mesmo que o nome seja melhorado.
-- Subir `catalogVersion` para mudanças de conteúdo e `schemaVersion` apenas para mudanças incompatíveis de estrutura.
-- Só preencher `videoUrl` após verificação humana de autoria, estabilidade e adequação técnica.
-

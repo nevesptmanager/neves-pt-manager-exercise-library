@@ -1,1248 +1,948 @@
 {
-  "schemaVersion": 1,
-  "catalogVersion": "1.0.0",
-  "generatedOn": "2026-08-24",
+  "schemaVersion": 2,
+  "catalogVersion": "2.0.0",
+  "generatedOn": "2026-09-25",
   "sourceAudit": {
-    "repository": "https://github.com/yuhonas/free-exercise-db",
-    "datasetPath": "dist/exercises.json",
-    "license": "Unlicense",
-    "sourceRecordCount": 873,
-    "sourceSha256": "d68a817484964095e6af0be2cdcbcc2c2504168d1d190c7d5c725ce52f3ae1f4",
-    "mediaCopied": false,
-    "instructionsCopied": false
+    "ecosystem": "Neves PT Manager",
+    "curation": "Canonical movement library (equipment decoupled)",
+    "totalRecords": 44,
+    "allVideosVerified": true,
+    "equipmentDecoupled": true
+  },
+  "legacyIdMapping": {
+    "barbell-bench-press": "exe_chest_flat_bench_press",
+    "dumbbell-bench-press": "exe_chest_flat_bench_press",
+    "incline-barbell-bench-press": "exe_chest_incline_bench_press",
+    "incline-dumbbell-press": "exe_chest_incline_bench_press",
+    "dumbbell-fly": "exe_chest_flyes",
+    "cable-crossover": "exe_chest_flyes",
+    "machine-chest-press": "exe_chest_flyes",
+    "push-up": "exe_chest_push_ups",
+    "parallel-bar-dip": "exe_chest_dips",
+    "lat-pulldown": "exe_back_lat_pulldown",
+    "close-grip-lat-pulldown": "exe_back_lat_pulldown",
+    "barbell-row": "exe_back_bent_over_row",
+    "one-arm-dumbbell-row": "exe_back_single_arm_row",
+    "pull-up": "exe_back_pull_ups",
+    "assisted-pull-up": "exe_back_pull_ups",
+    "seated-cable-row": "exe_back_seated_row",
+    "inverted-row": "exe_back_seated_row",
+    "barbell-shoulder-press": "exe_shoulders_overhead_press",
+    "dumbbell-shoulder-press": "exe_shoulders_overhead_press",
+    "machine-shoulder-press": "exe_shoulders_overhead_press",
+    "dumbbell-lateral-raise": "exe_shoulders_lateral_raise",
+    "dumbbell-front-raise": "exe_shoulders_front_raise",
+    "rear-delt-fly": "exe_shoulders_reverse_flyes",
+    "face-pull": "exe_shoulders_face_pull",
+    "barbell-curl": "exe_biceps_curl",
+    "ez-bar-curl": "exe_biceps_curl",
+    "dumbbell-biceps-curl": "exe_biceps_curl",
+    "cable-biceps-curl": "exe_biceps_curl",
+    "hammer-curl": "exe_biceps_hammer_curl",
+    "preacher-curl": "exe_biceps_concentration_curl",
+    "incline-dumbbell-curl": "exe_biceps_incline_curl",
+    "ez-bar-skull-crusher": "exe_triceps_skull_crushers",
+    "triceps-pushdown": "exe_triceps_pushdown",
+    "rope-triceps-pushdown": "exe_triceps_pushdown",
+    "overhead-rope-triceps-extension": "exe_triceps_overhead_extension",
+    "dumbbell-triceps-extension": "exe_triceps_overhead_extension",
+    "bench-dip": "exe_triceps_bench_dips",
+    "close-grip-bench-press": "exe_triceps_bench_dips",
+    "bodyweight-squat": "exe_quadriceps_squat",
+    "back-squat": "exe_quadriceps_squat",
+    "front-squat": "exe_quadriceps_squat",
+    "goblet-squat": "exe_quadriceps_squat",
+    "dumbbell-lunge": "exe_quadriceps_lunges",
+    "dumbbell-step-up": "exe_quadriceps_lunges",
+    "bulgarian-split-squat": "exe_quadriceps_bulgarian_split_squat",
+    "leg-press": "exe_quadriceps_leg_press",
+    "leg-extension": "exe_quadriceps_leg_extension",
+    "romanian-deadlift": "exe_hamstrings_romanian_deadlift",
+    "stiff-leg-dumbbell-deadlift": "exe_hamstrings_romanian_deadlift",
+    "lying-leg-curl": "exe_hamstrings_leg_curl",
+    "seated-leg-curl": "exe_hamstrings_leg_curl",
+    "slider-leg-curl": "exe_hamstrings_leg_curl",
+    "glute-ham-raise": "exe_hamstrings_leg_curl",
+    "barbell-hip-thrust": "exe_glutes_hip_thrust",
+    "glute-bridge": "exe_glutes_glute_bridge",
+    "single-leg-glute-bridge": "exe_glutes_glute_bridge",
+    "cable-glute-kickback": "exe_glutes_hip_abduction",
+    "cable-pull-through": "exe_glutes_hip_abduction",
+    "band-hip-extension": "exe_glutes_hip_abduction",
+    "standing-calf-raise": "exe_calves_standing_calf_raise",
+    "standing-dumbbell-calf-raise": "exe_calves_standing_calf_raise",
+    "leg-press-calf-raise": "exe_calves_standing_calf_raise",
+    "smith-machine-calf-raise": "exe_calves_standing_calf_raise",
+    "seated-calf-raise": "exe_calves_seated_calf_raise",
+    "plank": "exe_abs_plank",
+    "dead-bug": "exe_abs_plank",
+    "crunch": "exe_abs_crunch",
+    "reverse-crunch": "exe_abs_crunch",
+    "cable-crunch": "exe_abs_crunch",
+    "hanging-leg-raise": "exe_abs_leg_raise",
+    "ab-wheel-rollout": "exe_abs_ab_wheel_rollout",
+    "pallof-press": "exe_abs_russian_twist"
   },
   "exercises": [
     {
-      "id": "barbell-bench-press",
+      "id": "exe_chest_flat_bench_press",
       "names": {
-        "pt": "Supino com Barra",
-        "en": "Barbell Bench Press"
+        "pt": "Supino Plano",
+        "en": "Flat Bench Press"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
-        "exerciseName": "Barbell Bench Press - Medium Grip"
-      }
+      "instructions": {
+        "pt": "Deitar no banco plano com os pés bem assentes no chão e as omoplatas retraídas. Baixar a carga de forma controlada até à linha média do peito, mantendo os cotovelos a cerca de 45-75 graus do tronco, e empurrar verticalmente até à extensão quase completa dos braços.",
+        "en": "Lie flat on the bench with feet flat on the floor and shoulder blades retracted. Lower the weight under control to mid-chest level, keeping elbows at 45-75 degrees to the torso, and press upward until arms are almost fully extended."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=rT7DgCr-3pg",
+      "legacyIds": [
+        "barbell-bench-press",
+        "dumbbell-bench-press"
+      ]
     },
     {
-      "id": "dumbbell-bench-press",
+      "id": "exe_chest_incline_bench_press",
       "names": {
-        "pt": "Supino com Halteres",
-        "en": "Dumbbell Bench Press"
+        "pt": "Supino Inclinado",
+        "en": "Incline Bench Press"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Bench_Press",
-        "exerciseName": "Dumbbell Bench Press"
-      }
+      "instructions": {
+        "pt": "Ajustar o banco a 30-45 graus. Com as omoplatas fixas e o peito aberto, descer a carga de forma controlada até à parte superior do peito e empurrar verticalmente mantendo a tensão no peitoral sem bloquear os cotovelos.",
+        "en": "Set the bench to 30-45 degrees. With shoulder blades retracted and chest up, lower the weight under control to the upper chest and press vertically, keeping tension on the pectorals without locking out elbows."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=8iPEnn-ltC8",
+      "legacyIds": [
+        "incline-barbell-bench-press",
+        "incline-dumbbell-press"
+      ]
     },
     {
-      "id": "incline-barbell-bench-press",
+      "id": "exe_chest_decline_bench_press",
       "names": {
-        "pt": "Supino Inclinado com Barra",
-        "en": "Incline Barbell Bench Press"
+        "pt": "Supino Declinado",
+        "en": "Decline Bench Press"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Incline_Bench_Press_-_Medium_Grip",
-        "exerciseName": "Barbell Incline Bench Press - Medium Grip"
-      }
+      "instructions": {
+        "pt": "Deitar no banco declinado fixando as pernas nos suportes. Descer a carga com controlo até à zona inferior do peito e empurrar para cima de forma firme, mantendo as omoplatas encostadas ao banco.",
+        "en": "Lie on the decline bench securing your legs in the rollers. Lower the weight under control to the lower chest and press upward firmly, keeping shoulder blades pressed against the bench."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=LfyQBUKR8SE",
+      "legacyIds": []
     },
     {
-      "id": "incline-dumbbell-press",
+      "id": "exe_chest_flyes",
       "names": {
-        "pt": "Supino Inclinado com Halteres",
-        "en": "Incline Dumbbell Press"
+        "pt": "Aberturas / Crucifixo",
+        "en": "Chest Flyes"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Incline_Dumbbell_Press",
-        "exerciseName": "Incline Dumbbell Press"
-      }
+      "instructions": {
+        "pt": "Deitado no banco com os braços elevados e uma ligeira flexão fixa nos cotovelos, abrir os braços num movimento de arco amplo até sentir o alongamento do peito, fechando os braços de volta ao topo pela contração do peitoral.",
+        "en": "Lie on a bench with arms raised and a slight bend in the elbows. Open arms in a wide arc until a stretch is felt across the chest, then bring them back together at the top squeezing the pectorals."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=eozdVDA78K0",
+      "legacyIds": [
+        "dumbbell-fly",
+        "cable-crossover",
+        "machine-chest-press"
+      ]
     },
     {
-      "id": "dumbbell-fly",
+      "id": "exe_chest_push_ups",
       "names": {
-        "pt": "Aberturas com Halteres",
-        "en": "Dumbbell Fly"
+        "pt": "Flexões de Braços",
+        "en": "Push-ups"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Flyes",
-        "exerciseName": "Dumbbell Flyes"
-      }
+      "instructions": {
+        "pt": "Em posição de prancha no solo com as mãos afastadas à largura dos ombros e core contraído, fletir os braços descendo o corpo em bloco até o peito quase tocar no chão, e empurrar o solo para voltar à posição inicial.",
+        "en": "In a plank position with hands slightly wider than shoulders and core engaged, lower the body in a straight line until the chest nearly touches the floor, then push the ground away to return to top."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=IODxDxX7oi4",
+      "legacyIds": [
+        "push-up"
+      ]
     },
     {
-      "id": "cable-crossover",
+      "id": "exe_chest_dips",
       "names": {
-        "pt": "Crossover no Cabo",
-        "en": "Cable Crossover"
+        "pt": "Fundos para Peitoral",
+        "en": "Chest Dips"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "chest",
       "muscleGroup": "Peito",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Cable_Crossover",
-        "exerciseName": "Cable Crossover"
-      }
-    },
-    {
-      "id": "machine-chest-press",
-      "names": {
-        "pt": "Press de Peito na Máquina",
-        "en": "Machine Chest Press"
+      "instructions": {
+        "pt": "Nas barras paralelas, inclinar o tronco ligeiramente para a frente e afastar ligeiramente os cotovelos. Descer o corpo até sentir um bom alongamento no peito (cerca de 90 graus nos cotovelos) e empurrar com força para subir.",
+        "en": "On parallel bars, lean your torso slightly forward and flare elbows slightly. Lower until you feel a good pectoral stretch (elbows at roughly 90 degrees) and press firmly back up."
       },
-      "region": "Membros Superiores",
-      "muscleGroup": "Peito",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Machine_Bench_Press",
-        "exerciseName": "Machine Bench Press"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=2z8JmcrW-As",
+      "legacyIds": [
+        "parallel-bar-dip"
+      ]
     },
     {
-      "id": "push-up",
+      "id": "exe_back_lat_pulldown",
       "names": {
-        "pt": "Flexões",
-        "en": "Push-Up"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Peito",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Pushups",
-        "exerciseName": "Pushups"
-      }
-    },
-    {
-      "id": "assisted-pull-up",
-      "names": {
-        "pt": "Elevações Assistidas",
-        "en": "Assisted Pull-Up"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Costas",
-      "equipment": "resistance band",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Band_Assisted_Pull-Up",
-        "exerciseName": "Band Assisted Pull-Up"
-      }
-    },
-    {
-      "id": "pull-up",
-      "names": {
-        "pt": "Elevações",
-        "en": "Pull-Up"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Costas",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Pullups",
-        "exerciseName": "Pullups"
-      }
-    },
-    {
-      "id": "lat-pulldown",
-      "names": {
-        "pt": "Puxada na Polia Alta",
+        "pt": "Puxada Alta",
         "en": "Lat Pulldown"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Wide-Grip_Lat_Pulldown",
-        "exerciseName": "Wide-Grip Lat Pulldown"
-      }
+      "instructions": {
+        "pt": "Sentado com as coxas bem firmes sob os apoios, segurar a pega com afastamento superior aos ombros. Puxar em direção à parte superior do peito conduzindo os cotovelos para baixo e para trás, mantendo o peito elevado.",
+        "en": "Sit with thighs secured under pads and grasp the bar wider than shoulder-width. Pull down toward the upper chest by driving elbows down and back, keeping the chest proud."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=CAwf7n6Luuc",
+      "legacyIds": [
+        "lat-pulldown",
+        "close-grip-lat-pulldown"
+      ]
     },
     {
-      "id": "close-grip-lat-pulldown",
+      "id": "exe_back_bent_over_row",
       "names": {
-        "pt": "Puxada Fechada na Polia Alta",
-        "en": "Close-Grip Lat Pulldown"
+        "pt": "Remada Curvada",
+        "en": "Bent-over Row"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Close-Grip_Front_Lat_Pulldown",
-        "exerciseName": "Close-Grip Front Lat Pulldown"
-      }
+      "instructions": {
+        "pt": "Com as pernas ligeiramente fletidas e tronco inclinado à frente mantendo a coluna neutra, puxar a carga em direção à cintura conduzindo os cotovelos para trás e aproximando as omoplatas no topo.",
+        "en": "With knees slightly bent and torso hinged forward with a flat back, pull the resistance toward your lower abdomen, driving elbows back and squeezing shoulder blades together."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=FWJR5Ve8gkQ",
+      "legacyIds": [
+        "barbell-row"
+      ]
     },
     {
-      "id": "barbell-row",
+      "id": "exe_back_single_arm_row",
       "names": {
-        "pt": "Remada com Barra",
-        "en": "Barbell Row"
+        "pt": "Remada Unilateral",
+        "en": "Single-arm Row"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Bent_Over_Barbell_Row",
-        "exerciseName": "Bent Over Barbell Row"
-      }
+      "instructions": {
+        "pt": "Apoiando um joelho e mão num banco plano mantendo as costas direitas, com o braço oposto puxar a carga junto ao tronco em direção à anca, sentindo a contração do dorsal e controlando a descida total.",
+        "en": "Place one knee and hand on a flat bench keeping your spine neutral. With the opposite arm, pull the weight toward your hip keeping the elbow close to your side, then lower under full control."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=dFzUjzfih7k",
+      "legacyIds": [
+        "one-arm-dumbbell-row"
+      ]
     },
     {
-      "id": "one-arm-dumbbell-row",
+      "id": "exe_back_pull_ups",
       "names": {
-        "pt": "Remada Unilateral com Haltere",
-        "en": "One-Arm Dumbbell Row"
+        "pt": "Elevações Pronadas",
+        "en": "Pull-ups"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "One-Arm_Dumbbell_Row",
-        "exerciseName": "One-Arm Dumbbell Row"
-      }
+      "instructions": {
+        "pt": "Segurar na barra com as palmas viradas para a frente (pega pronada) com abertura superior aos ombros. Puxar o corpo para cima até o queixo ultrapassar a barra, deprimindo as escápulas, e descer controladamente.",
+        "en": "Grip the overhead bar with palms facing forward wider than shoulder-width. Pull yourself up until your chin clears the bar, depressing the shoulder blades, and lower under complete control."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=eGo4IYlbE5g",
+      "legacyIds": [
+        "pull-up",
+        "assisted-pull-up"
+      ]
     },
     {
-      "id": "seated-cable-row",
+      "id": "exe_back_chin_ups",
       "names": {
-        "pt": "Remada Sentada no Cabo",
-        "en": "Seated Cable Row"
+        "pt": "Elevações Supinadas",
+        "en": "Chin-ups"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Seated_Cable_Rows",
-        "exerciseName": "Seated Cable Rows"
-      }
+      "instructions": {
+        "pt": "Segurar na barra com as palmas viradas para si (pega supinada) à largura dos ombros. Puxar o corpo verticalmente até o queixo passar acima da barra, mantendo o peito virado para a barra e descendo suavemente.",
+        "en": "Grip the overhead bar with palms facing you shoulder-width apart. Pull your body up until your chin is over the bar, keeping your chest up, and lower smoothly to full extension."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=brhRXlOhsAM",
+      "legacyIds": []
     },
     {
-      "id": "inverted-row",
+      "id": "exe_back_pullover",
       "names": {
-        "pt": "Remada Invertida",
-        "en": "Inverted Row"
+        "pt": "Pullover",
+        "en": "Pullover"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "back",
       "muscleGroup": "Costas",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Inverted_Row",
-        "exerciseName": "Inverted Row"
-      }
-    },
-    {
-      "id": "dumbbell-shoulder-press",
-      "names": {
-        "pt": "Press de Ombros com Halteres",
-        "en": "Dumbbell Shoulder Press"
+      "instructions": {
+        "pt": "Deitar no banco com os braços quase retos acima do peito. Descer a carga por trás da cabeça mantendo uma ligeira flexão nos cotovelos até sentir o dorsal alongar, voltando à verticalidade pela força das costas.",
+        "en": "Lie on a bench holding the weight above your chest with arms nearly straight. Lower the weight behind your head with slight elbow flexion until feeling a deep lat stretch, then pull back up."
       },
-      "region": "Membros Superiores",
-      "muscleGroup": "Ombros",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Shoulder_Press",
-        "exerciseName": "Dumbbell Shoulder Press"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=FK4rHfWKEac",
+      "legacyIds": []
     },
     {
-      "id": "barbell-shoulder-press",
+      "id": "exe_back_seated_row",
       "names": {
-        "pt": "Press de Ombros com Barra",
-        "en": "Barbell Shoulder Press"
+        "pt": "Remada Sentada",
+        "en": "Seated Row"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
-      "muscleGroup": "Ombros",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Shoulder_Press",
-        "exerciseName": "Barbell Shoulder Press"
-      }
+      "muscleGroupId": "back",
+      "muscleGroup": "Costas",
+      "instructions": {
+        "pt": "Sentar com os pés apoiados e joelhos semidobrados. Puxar a pega até junto ao abdómen mantendo a coluna ereta, apertando as omoplatas atrás e evitando balançar excessivamente com a lombar.",
+        "en": "Sit with feet braced and knees softly bent. Pull the handle toward your midsection keeping an upright posture, squeezing shoulder blades together and avoiding excessive torso swing."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=GZbfZ033f74",
+      "legacyIds": [
+        "seated-cable-row",
+        "inverted-row"
+      ]
     },
     {
-      "id": "machine-shoulder-press",
+      "id": "exe_shoulders_overhead_press",
       "names": {
-        "pt": "Press de Ombros na Máquina",
-        "en": "Machine Shoulder Press"
+        "pt": "Press Militar / Desenvolvimento",
+        "en": "Overhead Shoulder Press"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "shoulders",
       "muscleGroup": "Ombros",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Machine_Shoulder_Military_Press",
-        "exerciseName": "Machine Shoulder (Military) Press"
-      }
+      "instructions": {
+        "pt": "Em pé ou sentado com coluna alinhada e abdómen firme, empurrar a carga verticalmente a partir da linha dos ombros até à extensão dos braços acima da cabeça, sem hiperestender a lombar.",
+        "en": "Standing or seated with an engaged core and neutral spine, press the weight upward from shoulder height to full overhead arm extension, avoiding lower back arching."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=2yjwXTZQDDI",
+      "legacyIds": [
+        "barbell-shoulder-press",
+        "dumbbell-shoulder-press",
+        "machine-shoulder-press"
+      ]
     },
     {
-      "id": "dumbbell-lateral-raise",
+      "id": "exe_shoulders_lateral_raise",
       "names": {
-        "pt": "Elevação Lateral com Halteres",
-        "en": "Dumbbell Lateral Raise"
+        "pt": "Elevações Laterais",
+        "en": "Lateral Raises"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "shoulders",
       "muscleGroup": "Ombros",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Side_Lateral_Raise",
-        "exerciseName": "Side Lateral Raise"
-      }
+      "instructions": {
+        "pt": "Em pé com tronco ligeiramente inclinado para a frente, elevar os braços lateralmente até à altura dos ombros, conduzindo o movimento pelos cotovelos e controlando a descida sem impulsos.",
+        "en": "Stand with slight forward torso pitch. Raise arms out to sides until parallel to the floor, leading with elbows, and lower under control without using momentum."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=3VcKaXpzqRo",
+      "legacyIds": [
+        "dumbbell-lateral-raise"
+      ]
     },
     {
-      "id": "dumbbell-front-raise",
+      "id": "exe_shoulders_front_raise",
       "names": {
-        "pt": "Elevação Frontal com Halteres",
-        "en": "Dumbbell Front Raise"
+        "pt": "Elevações Frontais",
+        "en": "Front Raises"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "shoulders",
       "muscleGroup": "Ombros",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Front_Dumbbell_Raise",
-        "exerciseName": "Front Dumbbell Raise"
-      }
+      "instructions": {
+        "pt": "Em pé com postura firme, elevar a carga à frente do tronco até à linha dos ombros ou olhos com os braços semiextendidos, baixando de forma controlada sem balançar o corpo.",
+        "en": "Stand with upright posture and raise the weight forward in front of you up to eye level with arms nearly straight, lowering smoothly without swinging."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=-t7fuZ0KhDA",
+      "legacyIds": [
+        "dumbbell-front-raise"
+      ]
     },
     {
-      "id": "rear-delt-fly",
+      "id": "exe_shoulders_reverse_flyes",
       "names": {
-        "pt": "Aberturas Inversas",
-        "en": "Rear Delt Fly"
+        "pt": "Crucifixo Invertido / Pássaro",
+        "en": "Reverse Flyes"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "shoulders",
       "muscleGroup": "Ombros",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Reverse_Flyes",
-        "exerciseName": "Reverse Flyes"
-      }
+      "instructions": {
+        "pt": "Com o tronco inclinado à frente quase paralelo ao chão e coluna neutra, abrir os braços lateralmente focando na contração da parte de trás dos ombros e união das omoplatas.",
+        "en": "Hinge forward until torso is nearly parallel with floor. Raise arms outward to sides, focusing on contracting rear deltoids and retracting shoulder blades."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=6yMdhi2DVao",
+      "legacyIds": [
+        "rear-delt-fly"
+      ]
     },
     {
-      "id": "face-pull",
+      "id": "exe_shoulders_face_pull",
       "names": {
         "pt": "Face Pull",
         "en": "Face Pull"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "shoulders",
       "muscleGroup": "Ombros",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Face_Pull",
-        "exerciseName": "Face Pull"
-      }
-    },
-    {
-      "id": "barbell-curl",
-      "names": {
-        "pt": "Curl de Bíceps com Barra",
-        "en": "Barbell Curl"
+      "instructions": {
+        "pt": "Com a resistência na linha dos olhos, puxar em direção ao rosto rodando externamente os ombros e abrindo os cotovelos para trás, contraindo fortemente o deltóide posterior e trapézio.",
+        "en": "With resistance positioned at eye level, pull toward your face while externally rotating shoulders and driving elbows back, contracting rear delts and upper back."
       },
-      "region": "Membros Superiores",
-      "muscleGroup": "Bíceps",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Curl",
-        "exerciseName": "Barbell Curl"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=rep-qVOkqgk",
+      "legacyIds": [
+        "face-pull"
+      ]
     },
     {
-      "id": "ez-bar-curl",
+      "id": "exe_biceps_curl",
       "names": {
-        "pt": "Curl de Bíceps com Barra EZ",
-        "en": "EZ-Bar Curl"
+        "pt": "Curl de Bíceps",
+        "en": "Biceps Curl"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "biceps",
       "muscleGroup": "Bíceps",
-      "equipment": "ez bar",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "EZ-Bar_Curl",
-        "exerciseName": "EZ-Bar Curl"
-      }
+      "instructions": {
+        "pt": "Em pé ou sentado com cotovelos estáveis e colados ao tronco, fletir os braços elevando a carga através da contração dos bíceps, descendo controladamente até à extensão completa.",
+        "en": "Standing or seated with elbows pinned by your sides, curl the resistance up focusing on contracting biceps, then lower slowly back to full extension."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=ykJmrZ5v0Oo",
+      "legacyIds": [
+        "barbell-curl",
+        "ez-bar-curl",
+        "dumbbell-biceps-curl",
+        "cable-biceps-curl"
+      ]
     },
     {
-      "id": "dumbbell-biceps-curl",
-      "names": {
-        "pt": "Curl de Bíceps com Halteres",
-        "en": "Dumbbell Biceps Curl"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Bíceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Bicep_Curl",
-        "exerciseName": "Dumbbell Bicep Curl"
-      }
-    },
-    {
-      "id": "hammer-curl",
+      "id": "exe_biceps_hammer_curl",
       "names": {
         "pt": "Curl Martelo",
         "en": "Hammer Curl"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "biceps",
       "muscleGroup": "Bíceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Hammer_Curls",
-        "exerciseName": "Hammer Curls"
-      }
+      "instructions": {
+        "pt": "Segurar a carga com as palmas das mãos viradas para dentro (pega neutra). Fletir os cotovelos elevando a carga sem mover os braços para a frente, enfatizando o braquial e antebraço.",
+        "en": "Hold the weight with palms facing each other in a neutral grip. Curl upward without swinging elbows forward, targeting the brachialis and forearm muscles."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=zC3nLlEvin4",
+      "legacyIds": [
+        "hammer-curl"
+      ]
     },
     {
-      "id": "incline-dumbbell-curl",
+      "id": "exe_biceps_concentration_curl",
       "names": {
-        "pt": "Curl Inclinado com Halteres",
-        "en": "Incline Dumbbell Curl"
+        "pt": "Curl Concentrado",
+        "en": "Concentration Curl"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "biceps",
       "muscleGroup": "Bíceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Incline_Dumbbell_Curl",
-        "exerciseName": "Incline Dumbbell Curl"
-      }
+      "instructions": {
+        "pt": "Sentado com pernas afastadas, apoiar a face posterior do braço na parte interna da coxa. Fletir o cotovelo de forma isolada sem recorrer a movimentos do tronco.",
+        "en": "Sit with legs open and rest the back of your upper arm against your inner thigh. Curl the load upward in strict isolation without torso swaying."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=Jvj2wV0vOYU",
+      "legacyIds": [
+        "preacher-curl"
+      ]
     },
     {
-      "id": "cable-biceps-curl",
+      "id": "exe_biceps_incline_curl",
       "names": {
-        "pt": "Curl de Bíceps no Cabo",
-        "en": "Cable Biceps Curl"
+        "pt": "Curl no Banco Inclinado",
+        "en": "Incline Curl"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "biceps",
       "muscleGroup": "Bíceps",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Standing_Biceps_Cable_Curl",
-        "exerciseName": "Standing Biceps Cable Curl"
-      }
+      "instructions": {
+        "pt": "Deitar num banco inclinado a 45-60 graus deixando os braços caírem para trás do tronco. Fletir os cotovelos mantendo os braços para trás para enfatizar a cabeça longa do bíceps.",
+        "en": "Lie on an incline bench set to 45-60 degrees with arms hanging naturally behind torso. Curl the weight up while keeping upper arms back, emphasizing the biceps long head."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=soxrZlIl35U",
+      "legacyIds": [
+        "incline-dumbbell-curl"
+      ]
     },
     {
-      "id": "preacher-curl",
+      "id": "exe_triceps_skull_crushers",
       "names": {
-        "pt": "Curl no Banco Scott",
-        "en": "Preacher Curl"
+        "pt": "Extensão de Tríceps à Testa",
+        "en": "Skull Crushers"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
-      "muscleGroup": "Bíceps",
-      "equipment": "ez bar",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Preacher_Curl",
-        "exerciseName": "Preacher Curl"
-      }
-    },
-    {
-      "id": "close-grip-bench-press",
-      "names": {
-        "pt": "Supino com Pegada Fechada",
-        "en": "Close-Grip Bench Press"
-      },
-      "region": "Membros Superiores",
+      "muscleGroupId": "triceps",
       "muscleGroup": "Tríceps",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Close-Grip_Barbell_Bench_Press",
-        "exerciseName": "Close-Grip Barbell Bench Press"
-      }
-    },
-    {
-      "id": "bench-dip",
-      "names": {
-        "pt": "Fundos no Banco",
-        "en": "Bench Dip"
+      "instructions": {
+        "pt": "Deitar no banco com os braços apontados verticalmente para cima com ligeira inclinação atrás. Fletir apenas os cotovelos baixando a carga até à testa e estender novamente os braços.",
+        "en": "Lie flat holding the weight with arms angled slightly backward from vertical. Bend only at elbows to lower toward forehead, then extend arms back to starting point."
       },
-      "region": "Membros Superiores",
-      "muscleGroup": "Tríceps",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Bench_Dips",
-        "exerciseName": "Bench Dips"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=d_KZxkY_0cM",
+      "legacyIds": [
+        "ez-bar-skull-crusher"
+      ]
     },
     {
-      "id": "parallel-bar-dip",
+      "id": "exe_triceps_pushdown",
       "names": {
-        "pt": "Fundos nas Paralelas",
-        "en": "Parallel Bar Dip"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Tríceps",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dips_-_Triceps_Version",
-        "exerciseName": "Dips - Triceps Version"
-      }
-    },
-    {
-      "id": "triceps-pushdown",
-      "names": {
-        "pt": "Extensão de Tríceps na Polia",
+        "pt": "Extensão de Tríceps na Polia / Pushdown",
         "en": "Triceps Pushdown"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "triceps",
       "muscleGroup": "Tríceps",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Triceps_Pushdown",
-        "exerciseName": "Triceps Pushdown"
-      }
+      "instructions": {
+        "pt": "Em pé junto à polia com os cotovelos encostados às costelas, empurrar a pega para baixo até estender completamente os braços, contraindo os tríceps e controlando o retorno.",
+        "en": "Stand tall facing the cable with elbows tucked against sides. Push down until arms are fully extended, squeezing triceps, and control the upward return."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=2-LAMcpzODU",
+      "legacyIds": [
+        "triceps-pushdown",
+        "rope-triceps-pushdown"
+      ]
     },
     {
-      "id": "rope-triceps-pushdown",
+      "id": "exe_triceps_overhead_extension",
       "names": {
-        "pt": "Extensão de Tríceps com Corda",
-        "en": "Rope Triceps Pushdown"
+        "pt": "Extensão de Tríceps Francês",
+        "en": "Overhead Triceps Extension"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "triceps",
       "muscleGroup": "Tríceps",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Triceps_Pushdown_-_Rope_Attachment",
-        "exerciseName": "Triceps Pushdown - Rope Attachment"
-      }
+      "instructions": {
+        "pt": "Sentado ou em pé com o core firme, segurar a carga acima da cabeça com cotovelos virados para a frente. Baixar a carga por trás da cabeça fletindo os cotovelos e estender até ao topo.",
+        "en": "Seated or standing with core tight, hold the weight overhead with elbows forward. Lower the load behind head by bending elbows, then press back up overhead."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=-Vyt2QdsR7E",
+      "legacyIds": [
+        "overhead-rope-triceps-extension",
+        "dumbbell-triceps-extension"
+      ]
     },
     {
-      "id": "overhead-rope-triceps-extension",
+      "id": "exe_triceps_bench_dips",
       "names": {
-        "pt": "Extensão de Tríceps Acima da Cabeça com Corda",
-        "en": "Overhead Rope Triceps Extension"
+        "pt": "Fundos entre Bancos",
+        "en": "Bench Dips"
       },
+      "regionId": "upper",
       "region": "Membros Superiores",
+      "muscleGroupId": "triceps",
       "muscleGroup": "Tríceps",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Triceps_Overhead_Extension_with_Rope",
-        "exerciseName": "Triceps Overhead Extension with Rope"
-      }
+      "instructions": {
+        "pt": "Apoiar as mãos num banco atrás das costas e os pés à frente. Descer o corpo fletindo os cotovelos até 90 graus mantendo as costas perto do banco, empurrando pelas mãos para subir.",
+        "en": "Place palms on a bench behind you with feet forward. Lower hips by bending elbows to 90 degrees keeping back close to bench, then press through palms to return upright."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=0326dy_-CzM",
+      "legacyIds": [
+        "bench-dip",
+        "close-grip-bench-press"
+      ]
     },
     {
-      "id": "dumbbell-triceps-extension",
+      "id": "exe_quadriceps_squat",
       "names": {
-        "pt": "Extensão de Tríceps com Haltere",
-        "en": "Dumbbell Triceps Extension"
+        "pt": "Agachamento",
+        "en": "Squat"
       },
-      "region": "Membros Superiores",
-      "muscleGroup": "Tríceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Standing_Dumbbell_Triceps_Extension",
-        "exerciseName": "Standing Dumbbell Triceps Extension"
-      }
-    },
-    {
-      "id": "ez-bar-skull-crusher",
-      "names": {
-        "pt": "Extensão de Tríceps Deitado com Barra EZ",
-        "en": "EZ-Bar Skull Crusher"
-      },
-      "region": "Membros Superiores",
-      "muscleGroup": "Tríceps",
-      "equipment": "ez bar",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "EZ-Bar_Skullcrusher",
-        "exerciseName": "EZ-Bar Skullcrusher"
-      }
-    },
-    {
-      "id": "bodyweight-squat",
-      "names": {
-        "pt": "Agachamento com Peso Corporal",
-        "en": "Bodyweight Squat"
-      },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "quadriceps",
       "muscleGroup": "Quadríceps",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Bodyweight_Squat",
-        "exerciseName": "Bodyweight Squat"
-      }
-    },
-    {
-      "id": "back-squat",
-      "names": {
-        "pt": "Agachamento com Barra",
-        "en": "Back Squat"
+      "instructions": {
+        "pt": "Com os pés à largura dos ombros e peito aberto, fletir as ancas e os joelhos empurrando a bacia para trás até as coxas ficarem paralelas ao chão, empurrando pelo chão para subir.",
+        "en": "Stand with feet shoulder-width and chest up. Hinge at hips and knees, sitting back until thighs are parallel to the floor, then drive through midfoot to stand upright."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Quadríceps",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Full_Squat",
-        "exerciseName": "Barbell Full Squat"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=gcNh17Ckjgg",
+      "legacyIds": [
+        "bodyweight-squat",
+        "back-squat",
+        "front-squat",
+        "goblet-squat"
+      ]
     },
     {
-      "id": "front-squat",
+      "id": "exe_quadriceps_lunges",
       "names": {
-        "pt": "Agachamento Frontal",
-        "en": "Front Squat"
+        "pt": "Afundos / Lunge",
+        "en": "Lunges"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "quadriceps",
       "muscleGroup": "Quadríceps",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Front_Barbell_Squat",
-        "exerciseName": "Front Barbell Squat"
-      }
-    },
-    {
-      "id": "goblet-squat",
-      "names": {
-        "pt": "Agachamento Goblet",
-        "en": "Goblet Squat"
+      "instructions": {
+        "pt": "Dar um passo em frente e fletir ambos os joelhos até formarem ângulos de cerca de 90 graus, mantendo o tronco vertical e o joelho de trás quase a tocar no chão, regressando à base.",
+        "en": "Step forward and drop hips until both knees form roughly 90-degree angles with torso upright and rear knee hovering just above floor, then drive back to start."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Quadríceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Goblet_Squat",
-        "exerciseName": "Goblet Squat"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=QOVaHwm-Q6U",
+      "legacyIds": [
+        "dumbbell-lunge",
+        "dumbbell-step-up"
+      ]
     },
     {
-      "id": "leg-press",
+      "id": "exe_quadriceps_bulgarian_split_squat",
       "names": {
-        "pt": "Prensa de Pernas",
+        "pt": "Agachamento Búlgaro",
+        "en": "Bulgarian Split Squat"
+      },
+      "regionId": "lower",
+      "region": "Membros Inferiores",
+      "muscleGroupId": "quadriceps",
+      "muscleGroup": "Quadríceps",
+      "instructions": {
+        "pt": "Apoiar o peito de um pé num banco atrás de si. Fletir o joelho frontal descendo a bacia na vertical até a coxa dianteira ficar paralela ao solo, subindo com força pelo calcanhar frontal.",
+        "en": "Elevate the rear foot on a bench behind you. Lower hips vertically until front thigh is parallel to the ground, then press through front heel to return to top."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=2C-uNgKwPLE",
+      "legacyIds": [
+        "bulgarian-split-squat"
+      ]
+    },
+    {
+      "id": "exe_quadriceps_leg_press",
+      "names": {
+        "pt": "Prensa de Pernas / Leg Press",
         "en": "Leg Press"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "quadriceps",
       "muscleGroup": "Quadríceps",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Leg_Press",
-        "exerciseName": "Leg Press"
-      }
+      "instructions": {
+        "pt": "Posicionar os pés na plataforma à largura dos ombros e costas bem apoiadas. Descer a plataforma fletindo os joelhos até 90 graus e empurrar sem bloquear a articulação dos joelhos.",
+        "en": "Place feet shoulder-width on the sled with lower back flat against seat. Lower sled until knees bend to 90 degrees, then press firmly away without locking knees."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=IZxyjW7MPJQ",
+      "legacyIds": [
+        "leg-press"
+      ]
     },
     {
-      "id": "leg-extension",
+      "id": "exe_quadriceps_leg_extension",
       "names": {
         "pt": "Extensão de Pernas",
         "en": "Leg Extension"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "quadriceps",
       "muscleGroup": "Quadríceps",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Leg_Extensions",
-        "exerciseName": "Leg Extensions"
-      }
-    },
-    {
-      "id": "dumbbell-lunge",
-      "names": {
-        "pt": "Afundos com Halteres",
-        "en": "Dumbbell Lunge"
+      "instructions": {
+        "pt": "Sentar com as costas no encosto e o rolo apoiado sobre as canelas. Estender os joelhos elevando o rolo até esticar as pernas contraindo os quadríceps, descendo com controlo contínuo.",
+        "en": "Sit with back against pad and roller over lower shins. Extend knees to raise pad until legs are straight, squeezing quads at top, and lower with continuous control."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Quadríceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Lunges",
-        "exerciseName": "Dumbbell Lunges"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=YyvSfVjQeL0",
+      "legacyIds": [
+        "leg-extension"
+      ]
     },
     {
-      "id": "bulgarian-split-squat",
+      "id": "exe_hamstrings_romanian_deadlift",
       "names": {
-        "pt": "Agachamento Búlgaro com Halteres",
-        "en": "Bulgarian Split Squat"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Quadríceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Split_Squat_with_Dumbbells",
-        "exerciseName": "Split Squat with Dumbbells"
-      }
-    },
-    {
-      "id": "dumbbell-step-up",
-      "names": {
-        "pt": "Subida ao Banco com Halteres",
-        "en": "Dumbbell Step-Up"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Quadríceps",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dumbbell_Step_Ups",
-        "exerciseName": "Dumbbell Step Ups"
-      }
-    },
-    {
-      "id": "romanian-deadlift",
-      "names": {
-        "pt": "Peso Morto Romeno",
+        "pt": "Levantamento Terra Romeno (RDL)",
         "en": "Romanian Deadlift"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "hamstrings",
       "muscleGroup": "Isquiotibiais",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Romanian_Deadlift",
-        "exerciseName": "Romanian Deadlift"
-      }
+      "instructions": {
+        "pt": "Com os pés à largura da bacia e joelhos ligeiramente destravados, empurrar a bacia para trás inclinando o tronco com coluna reta até sentir alongamento nos isquiotibiais, voltando a subir pela extensão da anca.",
+        "en": "Stand with feet hip-width and knees soft. Hinge at hips driving pelvis back with a neutral spine until hamstrings are fully stretched, then drive hips forward to return upright."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=JCXUYuzwNrM",
+      "legacyIds": [
+        "romanian-deadlift",
+        "stiff-leg-dumbbell-deadlift"
+      ]
     },
     {
-      "id": "stiff-leg-dumbbell-deadlift",
+      "id": "exe_hamstrings_leg_curl",
       "names": {
-        "pt": "Peso Morto de Pernas Estendidas com Halteres",
-        "en": "Stiff-Leg Dumbbell Deadlift"
+        "pt": "Flexão de Pernas / Mesa Flexora",
+        "en": "Leg Curl"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "hamstrings",
       "muscleGroup": "Isquiotibiais",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Stiff-Legged_Dumbbell_Deadlift",
-        "exerciseName": "Stiff-Legged Dumbbell Deadlift"
-      }
+      "instructions": {
+        "pt": "Deitado ou sentado no aparelho com o rolo posicionado logo acima dos calcanhares, fletir os joelhos puxando os calcanhares em direção aos glúteos e retornar estendendo lentamente.",
+        "en": "Positioned in the leg curl machine with pad just above heels, curl heels toward glutes by flexing knees, pause at peak contraction, and slowly lower back down."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=1Tq3QdYUuHs",
+      "legacyIds": [
+        "lying-leg-curl",
+        "seated-leg-curl",
+        "slider-leg-curl",
+        "glute-ham-raise"
+      ]
     },
     {
-      "id": "lying-leg-curl",
+      "id": "exe_glutes_hip_thrust",
       "names": {
-        "pt": "Flexão de Pernas Deitado",
-        "en": "Lying Leg Curl"
+        "pt": "Elevação Pélvica / Hip Thrust",
+        "en": "Hip Thrust"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
-      "muscleGroup": "Isquiotibiais",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Lying_Leg_Curls",
-        "exerciseName": "Lying Leg Curls"
-      }
-    },
-    {
-      "id": "seated-leg-curl",
-      "names": {
-        "pt": "Flexão de Pernas Sentado",
-        "en": "Seated Leg Curl"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Isquiotibiais",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Seated_Leg_Curl",
-        "exerciseName": "Seated Leg Curl"
-      }
-    },
-    {
-      "id": "slider-leg-curl",
-      "names": {
-        "pt": "Flexão de Pernas Deslizante",
-        "en": "Slider Leg Curl"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Isquiotibiais",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Platform_Hamstring_Slides",
-        "exerciseName": "Platform Hamstring Slides"
-      }
-    },
-    {
-      "id": "glute-ham-raise",
-      "names": {
-        "pt": "Elevação Glúteo-Isquiotibial",
-        "en": "Glute-Ham Raise"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Isquiotibiais",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Natural_Glute_Ham_Raise",
-        "exerciseName": "Natural Glute Ham Raise"
-      }
-    },
-    {
-      "id": "barbell-hip-thrust",
-      "names": {
-        "pt": "Hip Thrust com Barra",
-        "en": "Barbell Hip Thrust"
-      },
-      "region": "Membros Inferiores",
+      "muscleGroupId": "glutes",
       "muscleGroup": "Glúteos",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Hip_Thrust",
-        "exerciseName": "Barbell Hip Thrust"
-      }
+      "instructions": {
+        "pt": "Apoiar as costas à altura das omoplatas num banco fixo e pés assentes no chão. Elevar a bacia até o tronco e coxas formarem uma linha reta paralela ao chão, contraindo fortemente os glúteos no pico.",
+        "en": "Rest upper back across a bench with feet flat on the floor. Drive hips up until thighs and torso align parallel to floor, squeezing glutes hard at the top."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=SEdqd1n0cvg",
+      "legacyIds": [
+        "barbell-hip-thrust"
+      ]
     },
     {
-      "id": "glute-bridge",
+      "id": "exe_glutes_glute_bridge",
       "names": {
         "pt": "Ponte de Glúteos",
         "en": "Glute Bridge"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "glutes",
       "muscleGroup": "Glúteos",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Butt_Lift_Bridge",
-        "exerciseName": "Butt Lift (Bridge)"
-      }
-    },
-    {
-      "id": "single-leg-glute-bridge",
-      "names": {
-        "pt": "Ponte de Glúteos Unilateral",
-        "en": "Single-Leg Glute Bridge"
+      "instructions": {
+        "pt": "Deitar no chão de barriga para cima com os joelhos dobrados e pés perto dos glúteos. Elevar a bacia empurrando pelos calcanhares e apertando os glúteos no topo sem curvar a lombar.",
+        "en": "Lie face up with knees bent and feet flat near hips. Drive through heels to elevate pelvis toward the ceiling, squeezing glutes without overarching the lower back."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Glúteos",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Single_Leg_Glute_Bridge",
-        "exerciseName": "Single Leg Glute Bridge"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=wPM8icPu6H8",
+      "legacyIds": [
+        "glute-bridge",
+        "single-leg-glute-bridge"
+      ]
     },
     {
-      "id": "cable-glute-kickback",
+      "id": "exe_glutes_hip_abduction",
       "names": {
-        "pt": "Coice de Glúteo no Cabo",
-        "en": "Cable Glute Kickback"
+        "pt": "Abdução da Anca",
+        "en": "Hip Abduction"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "glutes",
       "muscleGroup": "Glúteos",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "One-Legged_Cable_Kickback",
-        "exerciseName": "One-Legged Cable Kickback"
-      }
+      "instructions": {
+        "pt": "Sentado na máquina de abdução ou em pé com resistência, afastar as pernas lateralmente contra a resistência focando no glúteo médio, controlando o retorno à posição inicial.",
+        "en": "Seated in abduction machine or standing with resistance, press thighs outward against resistance targeting the gluteus medius, controlling the inward return."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=hBrdH2y3a20",
+      "legacyIds": [
+        "cable-glute-kickback",
+        "cable-pull-through",
+        "band-hip-extension"
+      ]
     },
     {
-      "id": "cable-pull-through",
-      "names": {
-        "pt": "Pull-Through no Cabo",
-        "en": "Cable Pull-Through"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Glúteos",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Pull_Through",
-        "exerciseName": "Pull Through"
-      }
-    },
-    {
-      "id": "band-hip-extension",
-      "names": {
-        "pt": "Extensão da Anca com Banda",
-        "en": "Band Hip Extension"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Glúteos",
-      "equipment": "resistance band",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Hip_Extension_with_Bands",
-        "exerciseName": "Hip Extension with Bands"
-      }
-    },
-    {
-      "id": "standing-calf-raise",
+      "id": "exe_calves_standing_calf_raise",
       "names": {
         "pt": "Elevação de Gémeos em Pé",
         "en": "Standing Calf Raise"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "calves",
       "muscleGroup": "Gémeos",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Standing_Calf_Raises",
-        "exerciseName": "Standing Calf Raises"
-      }
-    },
-    {
-      "id": "standing-dumbbell-calf-raise",
-      "names": {
-        "pt": "Elevação de Gémeos em Pé com Halteres",
-        "en": "Standing Dumbbell Calf Raise"
+      "instructions": {
+        "pt": "Com as pontas dos pés apoiadas num degrau e pernas retas, descer os calcanhares para alongar a barriga da perna e empurrar ao máximo para cima sobre as pontas dos pés contraindo os gémeos.",
+        "en": "Stand with balls of feet on an elevated step and knees straight. Lower heels to achieve a deep calf stretch, then press up as high as possible on toes squeezing calves."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Gémeos",
-      "equipment": "dumbbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Standing_Dumbbell_Calf_Raise",
-        "exerciseName": "Standing Dumbbell Calf Raise"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=-M4-G8p8fmc",
+      "legacyIds": [
+        "standing-calf-raise",
+        "standing-dumbbell-calf-raise",
+        "leg-press-calf-raise",
+        "smith-machine-calf-raise"
+      ]
     },
     {
-      "id": "seated-calf-raise",
+      "id": "exe_calves_seated_calf_raise",
       "names": {
         "pt": "Elevação de Gémeos Sentado",
         "en": "Seated Calf Raise"
       },
+      "regionId": "lower",
       "region": "Membros Inferiores",
+      "muscleGroupId": "calves",
       "muscleGroup": "Gémeos",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Seated_Calf_Raise",
-        "exerciseName": "Seated Calf Raise"
-      }
-    },
-    {
-      "id": "leg-press-calf-raise",
-      "names": {
-        "pt": "Elevação de Gémeos na Prensa",
-        "en": "Leg Press Calf Raise"
+      "instructions": {
+        "pt": "Sentado no aparelho com os joelhos fletidos a 90 graus e almofada sobre as coxas, baixar os calcanhares para amplitude máxima e empurrar até ao topo focando no músculo sóleo.",
+        "en": "Sit with knees bent at 90 degrees and pad resting on lower thighs. Lower heels for a deep stretch and press up onto balls of feet, emphasizing the soleus muscle."
       },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Gémeos",
-      "equipment": "machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Calf_Press_On_The_Leg_Press_Machine",
-        "exerciseName": "Calf Press On The Leg Press Machine"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=JbyjNymZOt0",
+      "legacyIds": [
+        "seated-calf-raise"
+      ]
     },
     {
-      "id": "smith-machine-calf-raise",
+      "id": "exe_abs_plank",
       "names": {
-        "pt": "Elevação de Gémeos na Smith",
-        "en": "Smith Machine Calf Raise"
-      },
-      "region": "Membros Inferiores",
-      "muscleGroup": "Gémeos",
-      "equipment": "smith machine",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Smith_Machine_Calf_Raise",
-        "exerciseName": "Smith Machine Calf Raise"
-      }
-    },
-    {
-      "id": "plank",
-      "names": {
-        "pt": "Prancha",
+        "pt": "Prancha Isométrica",
         "en": "Plank"
       },
-      "region": "Core",
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
       "muscleGroup": "Abdómen",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Plank",
-        "exerciseName": "Plank"
-      }
-    },
-    {
-      "id": "dead-bug",
-      "names": {
-        "pt": "Dead Bug",
-        "en": "Dead Bug"
+      "instructions": {
+        "pt": "Apoiar antebraços e pontas dos pés no solo, alinhando cabeça, tronco e pernas numa linha reta. Manter o abdómen e glúteos contraídos sem permitir que a bacia descaia ou suba em excesso.",
+        "en": "Support body on forearms and toes in a straight line from head to heels. Keep abdominal wall braced and glutes squeezed, preventing hips from sagging or hiking up."
       },
-      "region": "Core",
-      "muscleGroup": "Abdómen",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Dead_Bug",
-        "exerciseName": "Dead Bug"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=ASdvN_XEl_c",
+      "legacyIds": [
+        "plank",
+        "dead-bug"
+      ]
     },
     {
-      "id": "crunch",
+      "id": "exe_abs_side_plank",
       "names": {
-        "pt": "Abdominal Crunch",
+        "pt": "Prancha Lateral",
+        "en": "Side Plank"
+      },
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
+      "muscleGroup": "Abdómen",
+      "instructions": {
+        "pt": "Deitar de lado apoiado sobre um antebraço com as pernas alinhadas. Elevar a bacia do chão formando uma linha reta diagonal e sustentar a posição através da contração dos oblíquos.",
+        "en": "Lie on your side supported on one forearm with legs stacked. Elevate hips off the floor until body forms a straight line from shoulders to feet, holding with obliques."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=K2VljzCC16g",
+      "legacyIds": []
+    },
+    {
+      "id": "exe_abs_crunch",
+      "names": {
+        "pt": "Crunch Abdominal",
         "en": "Crunch"
       },
-      "region": "Core",
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
       "muscleGroup": "Abdómen",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Crunches",
-        "exerciseName": "Crunches"
-      }
-    },
-    {
-      "id": "reverse-crunch",
-      "names": {
-        "pt": "Crunch Inverso",
-        "en": "Reverse Crunch"
+      "instructions": {
+        "pt": "Deitado de barriga para cima com joelhos dobrados, enrolar a parte superior do tronco elevando as omoplatas do chão através da contração abdominal, descendo devagar sem relaxar o core.",
+        "en": "Lie face up with knees bent and feet flat. Flex spine to raise shoulder blades off the floor through abdominal contraction, then lower slowly without relaxing tension."
       },
-      "region": "Core",
-      "muscleGroup": "Abdómen",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Reverse_Crunch",
-        "exerciseName": "Reverse Crunch"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=5ER5Of4MOPI",
+      "legacyIds": [
+        "crunch",
+        "reverse-crunch",
+        "cable-crunch"
+      ]
     },
     {
-      "id": "hanging-leg-raise",
+      "id": "exe_abs_leg_raise",
       "names": {
-        "pt": "Elevação de Pernas Suspenso",
-        "en": "Hanging Leg Raise"
+        "pt": "Elevação de Pernas",
+        "en": "Leg Raise"
       },
-      "region": "Core",
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
       "muscleGroup": "Abdómen",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Hanging_Leg_Raise",
-        "exerciseName": "Hanging Leg Raise"
-      }
+      "instructions": {
+        "pt": "Deitado de barriga para cima ou em suspensão, elevar as pernas unidas até formarem 90 graus com o tronco mantendo o controlo da bacia, e descer suavemente sem tocar com os pés no chão.",
+        "en": "Lie flat on back or hang from a bar. Raise legs together until perpendicular to torso while controlling pelvis, then lower smoothly without touching the floor."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=JB2oyawG9KI",
+      "legacyIds": [
+        "hanging-leg-raise"
+      ]
     },
     {
-      "id": "ab-wheel-rollout",
+      "id": "exe_abs_ab_wheel_rollout",
       "names": {
         "pt": "Roda Abdominal",
         "en": "Ab Wheel Rollout"
       },
-      "region": "Core",
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
       "muscleGroup": "Abdómen",
-      "equipment": "ab wheel",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Ab_Roller",
-        "exerciseName": "Ab Roller"
-      }
+      "instructions": {
+        "pt": "Ajoelhado no chão a segurar a roda abdominal, rolar para a frente estendendo o corpo com o abdómen em tensão máxima sem arquear a lombar, puxando a roda de volta pela flexão do core.",
+        "en": "Kneel on floor gripping the ab wheel. Roll forward extending torso with abs braced firmly to protect lower back, then contract abs to pull wheel back to starting position."
+      },
+      "videoUrl": "https://www.youtube.com/watch?v=rqiTPdK1cWg",
+      "legacyIds": [
+        "ab-wheel-rollout"
+      ]
     },
     {
-      "id": "cable-crunch",
+      "id": "exe_abs_russian_twist",
       "names": {
-        "pt": "Crunch no Cabo",
-        "en": "Cable Crunch"
+        "pt": "Russian Twist",
+        "en": "Russian Twist"
       },
-      "region": "Core",
+      "regionId": "core",
+      "region": "Tronco / Core",
+      "muscleGroupId": "abs",
       "muscleGroup": "Abdómen",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Cable_Crunch",
-        "exerciseName": "Cable Crunch"
-      }
-    },
-    {
-      "id": "pallof-press",
-      "names": {
-        "pt": "Press Pallof",
-        "en": "Pallof Press"
+      "instructions": {
+        "pt": "Sentar no chão com joelhos dobrados e tronco inclinado para trás a 45 graus com abdómen ativo. Rodar o tronco alternadamente para a esquerda e para a direita de forma controlada.",
+        "en": "Sit on floor with knees bent and torso inclined back at 45 degrees with engaged abs. Rotate torso smoothly from side to side in a controlled tempo."
       },
-      "region": "Core",
-      "muscleGroup": "Abdómen",
-      "equipment": "cable",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Pallof_Press",
-        "exerciseName": "Pallof Press"
-      }
-    },
-    {
-      "id": "back-extension",
-      "names": {
-        "pt": "Extensão Lombar",
-        "en": "Back Extension"
-      },
-      "region": "Core",
-      "muscleGroup": "Lombar",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Hyperextensions_Back_Extensions",
-        "exerciseName": "Hyperextensions (Back Extensions)"
-      }
-    },
-    {
-      "id": "floor-back-extension",
-      "names": {
-        "pt": "Extensão Lombar no Chão",
-        "en": "Floor Back Extension"
-      },
-      "region": "Core",
-      "muscleGroup": "Lombar",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Hyperextensions_With_No_Hyperextension_Bench",
-        "exerciseName": "Hyperextensions With No Hyperextension Bench"
-      }
-    },
-    {
-      "id": "superman",
-      "names": {
-        "pt": "Superman",
-        "en": "Superman"
-      },
-      "region": "Core",
-      "muscleGroup": "Lombar",
-      "equipment": "bodyweight",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Superman",
-        "exerciseName": "Superman"
-      }
-    },
-    {
-      "id": "good-morning",
-      "names": {
-        "pt": "Good Morning com Barra",
-        "en": "Barbell Good Morning"
-      },
-      "region": "Core",
-      "muscleGroup": "Lombar",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Stiff_Leg_Barbell_Good_Morning",
-        "exerciseName": "Stiff Leg Barbell Good Morning"
-      }
-    },
-    {
-      "id": "barbell-deadlift",
-      "names": {
-        "pt": "Peso Morto com Barra",
-        "en": "Barbell Deadlift"
-      },
-      "region": "Core",
-      "muscleGroup": "Lombar",
-      "equipment": "barbell",
-      "videoUrl": null,
-      "source": {
-        "dataset": "Free Exercise DB",
-        "exerciseId": "Barbell_Deadlift",
-        "exerciseName": "Barbell Deadlift"
-      }
+      "videoUrl": "https://www.youtube.com/watch?v=wkD8rjkodUI",
+      "legacyIds": [
+        "pallof-press"
+      ]
     }
   ]
 }
